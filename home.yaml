@@ -44,6 +44,9 @@ contents:
     location: Panther Beach
     date: 2026-10-17 17:47
     ig: DeqgzNzlK5N
+    reddit:
+      - post: 1xyaj09
+        sub: r/PeacefulSolitude
   - photo: P5109495
     origin: ~/photos/26.05.10 Shasta/edited/P5109495.jpg
     location: Shasta–Cascade
@@ -87,6 +90,28 @@ contents:
         sub: r/Fujifilm_X100VI
       - post: 1ubz6p7
         sub: r/Yosemite
+      - post: 1xya6ze
+        sub: r/paths
+      - post: 1y1ya2i
+        sub: r/natureisbeautiful
+  - photo: DSCF5426
+    origin: ~/photos/26.10.17 Panther/edits/DSCF5426.jpg
+    location: Panther Beach
+    date: 2026-10-17 17:09
+    ig: DeqgOh2FKmv
+    reddit:
+      - post: 1xzn0co
+        sub: r/LandscapePhotography
+      - post: 1xtzwiq
+        sub: r/scenery
+      - post: 1xp4qqo
+        sub: r/fujifilm
+      - post: 1xo3aj9
+        sub: r/natureporn
+      - post: 1xkf2p0
+        sub: r/EarthPorn
+      - post: 1xiehsy
+        sub: r/itookapicture
   - photo: P7159131
     origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159131.jpg
     location: San José
@@ -136,6 +161,18 @@ contents:
     reddit:
       - post: 1uhtqco
         sub: r/EarthPorn
+  - photo: PA245602
+    origin: ~/photos/26.10 New York Trip/edits/PA245602.jpg
+    location: New York
+    date: 2026-10-24 19:35
+    ig: Dfi9GPCAD1B
+    reddit:
+      - post: 1xyojqs
+        sub: r/itookapicture
+      - post: 1xo3ard
+        sub: r/TheNightFeeling
+      - post: 1xmz3x6
+        sub: r/ArtDeco
   - photo: P1034144
     origin: ~/photos/26.01 Austin/edits/P1034144.jpg
     location: Austin
@@ -157,13 +194,10 @@ contents:
         sub: r/itookapicture
       - post: 1u8un43
         sub: r/LandscapePhotography
-  - photo: P5252213
-    origin: ~/photos/26.05 Coastal North/edits/P5252213.jpg
+  - photo: P5252237
+    origin: ~/photos/26.05 Coastal North/edits/P5252237.jpg
     location: Point Reyes
-    date: 2026-05-25 17:50
-    reddit:
-      - post: 1uj2xxm
-        sub: r/wildlifephotography
+    date: 2026-05-25 17:51
   - photo: P7047961
     origin: ~/photos/26.07.04 SF/selects/exports/P7047961.jpg
     location: San Francisco
@@ -174,12 +208,26 @@ contents:
         sub: r/TheNightFeeling
       - post: 1v1ur9t
         sub: r/itookapicture
+  - photo: DSCF6492
+    origin: ~/photos/26.10 New York Trip/edits/DSCF6492.jpg
+    location: New York
+    date: 2026-10-26 11:58
+    ig: DfbuSBym8CY
+    reddit:
+      - post: 1xsws3h
+        sub: r/ReadingNook
+      - post: 1xqdqsp
+        sub: r/itookapicture
+      - post: 1xo3an4
+        sub: r/CozyPlaces
   - photo: P9042806
     origin: ~/photos/26.09.04 Tahoe/edits/P9042806-2-3.jpg
     location: Lake Tahoe
     date: 2026-09-04 14:22
     ig: DdPN9xNDwDm
     reddit:
+      - post: 1y3orc6
+        sub: r/EarthPorn
       - post: 1xakqoo
         sub: r/natureisbeautiful
       - post: 1wf21op
@@ -217,6 +265,16 @@ contents:
         sub: r/MostBeautiful
       - post: 1v6mvoi
         sub: r/seaporn
+  - photo: PA245340
+    origin: ~/photos/26.10 New York Trip/edits/PA245340-2.jpg
+    location: New York
+    date: 2026-10-24 13:53
+    ig: Dfk8fhIATne
+    reddit:
+      - post: 1xr6cgf
+        sub: r/itookapicture
+      - post: 1xmymva
+        sub: r/MostBeautiful
   - photo: P7037348
     origin: ~/photos/26.07 Misc/edits/P7037348.jpg
     location: San Francisco
@@ -252,6 +310,14 @@ contents:
     reddit:
       - post: 1u7ub30
         sub: r/BirdPhotography
+  - photo: DSCF7433
+    origin: ~/photos/26.11 Knoxville/edits/DSCF7433-2.jpg
+    location: Great Smoky Mountains
+    date: 2026-11-08 14:34
+    ig: Df6mlUGG7hu
+    reddit:
+      - post: 1xyolta
+        sub: r/mountains
   - photo: P9053375
     origin: ~/photos/26.09.04 Tahoe/edits/P9053375.jpg
     location: Lake Tahoe
@@ -270,16 +336,6 @@ contents:
     location: Panther Beach
     date: 2026-10-17 17:12
     ig: DeqgOh2FKmv
-  - photo: P7048213
-    origin: ~/photos/26.07.04 SF/selects/exports/P7048213.jpg
-    location: San Francisco
-    date: 2026-07-04 21:27
-    ig: Dad4iTmkt4g
-    reddit:
-      - post: 1v54yqz
-        sub: r/sanfrancisco
-      - post: 1updywd
-        sub: r/TheNightFeeling
   - photo: P5251263
     origin: ~/photos/26.05 Coastal North/edits/P5251263.jpg
     location: Muir Beach
@@ -290,6 +346,16 @@ contents:
         sub: r/EarthPorn
       - post: 1tu86d3
         sub: r/FoggyPics
+  - photo: PA266111
+    origin: ~/photos/26.10 New York Trip/edits/PA266111.jpg
+    location: New York
+    date: 2026-10-26 08:34
+    ig: DfnhrFXEhjh
+    reddit:
+      - post: 1xwl5p8
+        sub: r/itookapicture
+      - post: 1xo610v
+        sub: r/nycpics
   - photo: P7128817
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128817-7.jpg
     location: San Francisco
@@ -331,6 +397,18 @@ contents:
     location: Highway 1
     date: 2026-03-14 18:12
     ig: DYztW41lO0t
+  - photo: PA255634
+    origin: ~/photos/26.10 New York Trip/edits/PA255634.jpg
+    location: Hudson Valley
+    date: 2026-10-25 12:55
+    ig: DfF6EhrEjNG
+    reddit:
+      - post: 1xns6st
+        sub: r/itookapicture
+      - post: 1xj2diw
+        sub: r/MostBeautiful
+      - post: 1xj27dn
+        sub: r/Lighthouses
   - photo: DSCF3636
     origin: ~/photos/26.05.23 Yosemite/edits/DSCF3636.jpg
     location: Yosemite
@@ -392,6 +470,14 @@ contents:
       - post: 1u5pd3u
         sub: r/SanJose
       - post: 1u5viaq
+        sub: r/ArchitecturalRevival
+  - photo: PA245390
+    origin: ~/photos/26.10 New York Trip/edits/PA245390-2.jpg
+    location: New York
+    date: 2026-10-24 15:57
+    ig: DfEObwylG4M
+    reddit:
+      - post: 1xmn6bk
         sub: r/ArchitecturalRevival
   - photo: P1023333
     origin: ~/photos/26.01 Austin/edits/P1023333.jpg

@@ -7,7 +7,7 @@ date: '2026-11-07'
 until: '2026-11-09'
 source: 26.11 Knoxville
 hidden: false
-bust: 2
+bust: 5
 posts:
 - id: cades-cove
   title: Cades Cove
@@ -33,11 +33,10 @@ posts:
   - DSCF7583
   - DSCF7623
   - DSCF7582
-  - DSCF7487
+  - DSCF7624
   - DSCF7574
   - DSCF7660
   - DSCF7482
-  - DSCF7624
   - DSCF7565
 - id: glass-wide
   title: Window layers
@@ -73,15 +72,7 @@ posts:
   - DSCF6680
   - DSC00048
   - DSC00055
-- id: layover
-  title: Layover noir
-  nav: Layover
-  frames:
   - DSCF7720
-  - DSCF7732
-  - DSCF7728
-  - DSCF7747
-  - DSCF7764
 cover:
 - DSCF7499
 - DSCF7383
