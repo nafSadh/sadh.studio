@@ -265,6 +265,13 @@ contents:
     origin: ~/photos/26.10 New York Trip/edits/PA266416-2.jpg
     location: New York
     date: 2026-10-26 08:57
+  - photo: PA266376
+    origin: ~/photos/26.10 New York Trip/edits/PA266376.jpg
+    location: New York
+    date: 2026-10-26 08:53
+    reddit:
+      - post: 1xmzb6m
+        sub: r/CityPorn
   - photo: PA266314
     origin: ~/photos/26.10 New York Trip/edits/PA266314.jpg
     location: New York
@@ -316,6 +323,13 @@ contents:
     origin: ~/photos/26.10 New York Trip/edits/PA255874.jpg
     location: Hudson Valley
     date: 2026-10-25 16:59
+  - photo: PA255817
+    origin: ~/photos/26.10 New York Trip/edits/PA255817.jpg
+    location: Hudson Valley
+    date: 2026-10-25 16:03
+    reddit:
+      - post: 1xtzyiq
+        sub: r/natureporn
   - photos: PA255786
     location: Hudson Valley
     date: 2026-10-25 16:02
@@ -865,6 +879,13 @@ contents:
     location: Lake Tahoe
     date: 2026-09-04 13:21
     ig: DdPN9xNDwDm
+  - photo: P9042508
+    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042508-2.jpg
+    location: Lake Tahoe
+    date: 2026-09-04 13:19
+    reddit:
+      - post: 1y1ya9y
+        sub: r/BirdPhotography
   - photos: P9042304
     location: Lake Tahoe
     date: 2026-09-04 12:39
@@ -1049,6 +1070,13 @@ contents:
     origin: ~/photos/26.07.31 HMB/edits/DSCF4863.jpg
     location: Half Moon Bay
     date: 2026-07-31 18:14
+  - photo: P7280511
+    origin: ~/photos/26.07 Misc/edits/P7280511.jpg
+    location: San José
+    date: 2026-07-28 19:22
+    reddit:
+      - post: 1y33cij
+        sub: r/TheNightFeeling
   - photo: P7190427
     origin: ~/photos/26.07 Misc/selects/jpeg/P7190427.JPG
     location: San Francisco
@@ -2593,6 +2621,13 @@ contents:
     origin: ~/photos/26.01.16 Yosemite/lightroom/badger-jpeg/P1186206.jpg
     location: Yosemite
     date: 2026-01-18 17:45
+  - photo: P1186201
+    origin: ~/photos/26.01.16 Yosemite/edits/P1186201-6.jpg
+    location: Yosemite
+    date: 2026-01-18 16:16
+    reddit:
+      - post: 1y3znnm
+        sub: r/blackandwhite
   - photo: P1186164
     origin: ~/photos/26.01.16 Yosemite/lightroom/badger-jpeg/P1186164.jpg
     location: Yosemite
