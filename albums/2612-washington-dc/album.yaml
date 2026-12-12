@@ -1,0 +1,143 @@
+# album: one section per post, frames in order. Edit freely; albums_port.py keeps this file
+# unless run with --force. hidden: true builds the page but keeps it off /albums/ and the feed.
+name: Washington, D.C.
+sub: Marble, Stained Glass & Dusk
+when: 2026 December
+date: '2026-12-04'
+until: '2026-12-07'
+source: 26.12 DC
+hidden: false
+posts:
+- id: union-station
+  title: Union Station & Capitol Night
+  nav: Union Station
+  frames:
+  - DSDF0639
+  - PC047864
+  - PC047881
+  - PC047891
+  - DSDF0656
+  - DSDF0664
+  - PC047906
+- id: georgetown
+  title: Rose Park, Georgetown & Potomac Mist
+  nav: Georgetown
+  frames:
+  - DSDF0745
+  - DSDF0730
+  - DSDF0763
+  - DSDF0769
+  - DSDF0863
+  - DSDF0820
+  - DSDF0878
+  - DSDF0915
+  - DSDF0925
+  - DSDF0970
+  - DSDF0971
+  - DSDF0991
+  - DSDF0996
+  - DSDF1000
+- id: national-gallery
+  title: National Gallery & Multiverse
+  nav: National Gallery
+  frames:
+  - PC057935
+  - PC057937
+  - PC057945
+  - PC057946
+  - DSDF1063
+  - DSDF1070
+  - DSDF1071
+  - DSDF1073
+  - DSDF1095
+  - DSDF1108
+  - DSDF1127
+  - DSDF1136
+  - DSDF1163
+  - DSDF1174
+  - DSDF1204
+  - DSDF1217
+  - PC057955
+- id: mall-dusk
+  title: National Mall Sunset & Blue Hour
+  nav: Mall Dusk
+  frames:
+  - PC057996
+  - PC057997
+  - PC058029
+  - PC058044
+  - PC058047
+  - PC058055
+  - DSDF1248
+  - DSDF1257
+  - DSDF1297
+  - DSDF1308
+  - PC058078
+  - DSDF1330-1334
+  - PC058103
+  - PC058107
+  - PC058114
+  - DSDF1347
+- id: night-walks
+  title: Kogod Courtyard, Chinatown & Palmer Alley
+  nav: Night
+  frames:
+  - DSDF1355
+  - DSDF1374
+  - DSDF1413
+  - DSDF1419
+  - DSDF1454
+  - DSDF1456
+- id: galleries
+  title: Dupont, Phillips, Castle & Hirshhorn
+  nav: Galleries
+  frames:
+  - DSDF1530
+  - DSDF1542
+  - DSDF1585
+  - DSDF1601
+  - DSDF1603
+  - DSDF1616
+  - DSDF1675
+  - DSDF1694
+  - DSDF1700
+  - DSDF1715
+- id: cathedral
+  title: National Cathedral Stained Glass & Tower
+  nav: Cathedral
+  frames:
+  - DSDF1767
+  - DSDF1763
+  - DSDF1769
+  - DSDF1772
+  - DSDF1778
+  - DSDF1781
+  - DSDF1786
+  - DSDF1788
+  - DSDF1792
+  - DSDF1796
+  - DSDF1857
+  - DSDF1859
+  - DSDF1883
+  - DSDF1896
+  - DSDF1932
+  - DSDF1964
+  - DSDF1967
+  - DSDF1988
+- id: renwick
+  title: The Renwick & Foggy Bottom
+  nav: Renwick
+  frames:
+  - DSDF2017
+  - DSDF2024
+  - DSDF2031
+  - DSDF2038
+  - DSDF2048
+  - DSDF2082
+cover:
+- DSDF1767
+- DSDF0991
+- DSDF1616
+- DSDF1456
+- PC057955
+- PC058078
