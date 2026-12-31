@@ -9,167 +9,541 @@
 # flags any differences between the two.
 
 contents:
-  - photo: DSCF7700
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7700.JPG
-    location: Knoxville
-    date: 2026-11-09 14:16
-  - photo: DSCF7696
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7696.JPG
-    location: Knoxville
-    date: 2026-11-09 14:16
-  - photo: DSCF7673
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7673.JPG
-    location: Knoxville
-    date: 2026-11-09 14:08
-  - photo: DSCF7667
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7667.JPG
-    location: Knoxville
-    date: 2026-11-09 14:08
-  - photo: DSCF7660
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7660.JPG
-    location: Knoxville
-    date: 2026-11-09 14:07
-  - photo: DSCF7644
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7644.JPG
-    location: Knoxville
-    date: 2026-11-09 14:03
-  - photo: DSCF7624
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7624.JPG
+  - photos: DSDF2933
+    location: Chicago
+    date: 2026-12-29 12:00
+    stack:
+      - photo: DSDF2933
+        origin: ~/photos/26.12 Chicago/edits/DSDF2933.jpg
+      - photo: DSDF2887
+        origin: ~/photos/26.12 Chicago/edits/DSDF2887.jpg
+  - photos: DSDF2818
+    location: Chicago
+    date: 2026-12-29 11:13
+    stack:
+      - photo: DSDF2818
+        origin: ~/photos/26.12 Chicago/edits/DSDF2818.jpg
+      - photo: DSDF2827
+        origin: ~/photos/26.12 Chicago/edits/DSDF2827.jpg
+  - photo: DSDF2746
+    origin: ~/photos/26.12 Chicago/edits/DSDF2746.jpg
+    location: Chicago
+    date: 2026-12-29 10:20
+  - photos: PC289575
+    location: Chicago
+    date: 2026-12-28 10:33
+    stack:
+      - photo: PC289575
+        origin: ~/photos/26.12 Chicago/edits/PC289575.jpg
+      - photo: PC289527
+        origin: ~/photos/26.12 Chicago/edits/PC289527_cooper_2pt_plumb.jpg
+      - photo: PC289768
+        origin: ~/photos/26.12 Chicago/edits/PC289768.jpg
+  - photos: PC289109
+    location: Chicago
+    date: 2026-12-28 09:37
+    stack:
+      - photo: PC289109
+        origin: ~/photos/26.12 Chicago/edits/PC289107-9111_marina-city-waves-25mm-vert-stitch.jpg
+      - photo: PC289264
+        origin: ~/photos/26.12 Chicago/edits/PC289264_monet_water_abstract.jpg
+  - photos: PC279041
+    location: Chicago
+    date: 2026-12-27 14:49
+    stack:
+      - photo: PC279041
+        origin: ~/photos/26.12 Chicago/edits/PC279041.jpg
+      - photo: PC278668
+        origin: ~/photos/26.12 Chicago/edits/PC278668_plumbed_master.jpg
+      - photo: PC278831
+        origin: ~/photos/26.12 Chicago/edits/PC278831-8834_straus-twigs-focus-stack.jpg
+  - photos: PC278737
+    location: Chicago
+    date: 2026-12-27 14:19
+    stack:
+      - photo: PC278737
+        origin: ~/photos/26.12 Chicago/edits/PC278737-8766_lakeshoredrive-traffic-motionbar.jpg
+      - photo: PC278766
+        origin: ~/photos/26.12 Chicago/edits/PC278737-8766_lakeshoredrive-carfree-clean-stack.jpg
+  - photos: DSDF2575
+    location: Chicago
+    date: 2026-12-27 13:17
+    stack:
+      - photo: DSDF2575
+        origin: ~/photos/26.12 Chicago/edits/DSDF2575.jpg
+      - photo: DSDF2566
+        origin: ~/photos/26.12 Chicago/edits/DSDF2566_opt2_noir_gold.jpg
+  - photos: DSDF2491
+    location: Chicago
+    date: 2026-12-27 12:50
+    stack:
+      - photo: DSDF2491
+        origin: ~/photos/26.12 Chicago/edits/DSDF2491.jpg
+      - photo: DSDF2423
+        origin: ~/photos/26.12 Chicago/edits/DSDF2423.jpg
+      - photo: DSDF2411
+        origin: ~/photos/26.12 Chicago/edits/DSDF2411.jpg
+  - photos: DSDF2183
+    location: Chicago
+    date: 2026-12-26 17:35
+    stack:
+      - photo: DSDF2183
+        origin: ~/photos/26.12 Chicago/edits/DSDF2183-2185_chicago-river-night-boat.jpg
+      - photo: DSDF2166
+        origin: ~/photos/26.12 Chicago/edits/DSDF2166.jpg
+  - photos: PC268445
+    location: Chicago
+    date: 2026-12-26 13:57
+    stack:
+      - photo: PC268445
+        origin: ~/photos/26.12 Chicago/edits/PC268445-8446_caillebotte-gallery-16mm-pano_refined_slate.jpg
+      - photo: PC268380
+        origin: ~/photos/26.12 Chicago/edits/PC268378-8380_delvaux-doorway-396-pure23mm-6.5s-graded.jpg
+      - photo: PC268378
+        origin: ~/photos/26.12 Chicago/edits/PC268378-2.jpg
+  - photos: PC268210
+    location: Chicago
+    date: 2026-12-26 11:19
+    stack:
+      - photo: PC268210
+        origin: ~/photos/26.12 Chicago/edits/PC268210-8226_jet-flightpath-gothic-spire-chronophoto.jpg
+      - photo: PC268226
+        origin: ~/photos/26.12 Chicago/edits/PC268210-8226_jet-flightpath-gothic-spire-chronophoto_opt2_graphic_bw.jpg
+  - photo: PC268188
+    origin: ~/photos/26.12 Chicago/edits/PC268188_liquid_mercury_chrome.jpg
+    location: Chicago
+    date: 2026-12-26 11:15
+  - photos: PC268067
+    location: Chicago
+    date: 2026-12-26 11:04
+    stack:
+      - photo: PC268067
+        origin: ~/photos/26.12 Chicago/edits/PC268067-8082_millennium-rink-23mm-rear-curtain-ribbon.jpg
+      - photo: PC268096
+        origin: ~/photos/26.12 Chicago/edits/PC268096-8110_millennium-rink-9mm-full-stream-lead.jpg
+  - photos: PC267896
+    location: Chicago
+    date: 2026-12-26 10:16
+    stack:
+      - photo: PC267896
+        origin: ~/photos/26.12 Chicago/edits/PC267896-7918_preston-bradley-dome-longexp-stitch.jpg
+      - photo: PC267808
+        origin: ~/photos/26.12 Chicago/edits/PC267808_opt2_rembrandt.jpg
+  - photos: PC258698
+    location: Chicago
+    date: 2026-12-25 13:53
+    stack:
+      - photo: PC258698
+        origin: ~/photos/26.12 Chicago/edits/PC258698-8703_lakemichigan-coastline-40mm-vert-stack_opt2_sunset_split.jpg
+      - photo: PC258708
+        origin: ~/photos/26.12 Chicago/edits/PC258708-8713_chicago-skyline-jet-150mm-vert-composite_natural_sunset.jpg
+  - photo: DSDF2017
+    origin: ~/photos/26.12 DC/edits/DSDF2017.jpg
+    location: "Washington, D.C."
+    date: 2026-12-07 10:49
+  - photos: DSDF1932
+    location: "Washington, D.C."
+    date: 2026-12-07 10:14
+    stack:
+      - photo: DSDF1932
+        origin: ~/photos/26.12 DC/edits/DSDF1932.jpg
+      - photo: DSDF1964
+        origin: ~/photos/26.12 DC/edits/DSDF1964.jpg
+  - photos: DSDF1767
+    location: "Washington, D.C."
+    date: 2026-12-07 09:36
+    stack:
+      - photo: DSDF1767
+        origin: ~/photos/26.12 DC/edits/DSDF1767.jpg
+      - photo: DSDF1859
+        origin: ~/photos/26.12 DC/edits/DSDF1859.jpg
+      - photo: DSDF1796
+        origin: ~/photos/26.12 DC/edits/DSDF1796.jpg
+  - photos: DSDF1763
+    location: "Washington, D.C."
+    date: 2026-12-07 09:35
+    stack:
+      - photo: DSDF1763
+        origin: ~/photos/26.12 DC/edits/DSDF1763.jpg
+      - photo: DSDF1788
+        origin: ~/photos/26.12 DC/edits/DSDF1788-2.jpg
+  - photo: DSDF1700
+    origin: ~/photos/26.12 DC/edits/DSDF1700.jpg
+    location: "Washington, D.C."
+    date: 2026-12-06 11:46
+  - photos: DSDF1603
+    location: "Washington, D.C."
+    date: 2026-12-06 08:55
+    stack:
+      - photo: DSDF1603
+        origin: ~/photos/26.12 DC/edits/DSDF1603.jpg
+      - photo: DSDF1585
+        origin: ~/photos/26.12 DC/edits/DSDF1585.jpg
+  - photo: DSDF1601
+    origin: ~/photos/26.12 DC/edits/DSDF1601.jpg
+    location: "Washington, D.C."
+    date: 2026-12-06 08:54
+  - photo: PC058114
+    origin: ~/photos/26.12 DC/edits/PC058114.jpg
+    location: "Washington, D.C."
+    date: 2026-12-05 14:04
+  - photos: PC058078
+    location: "Washington, D.C."
+    date: 2026-12-05 13:56
+    stack:
+      - photo: PC058078
+        origin: ~/photos/26.12 DC/edits/PC058078.jpg
+      - photo: PC057935
+        origin: ~/photos/26.12 DC/edits/PC057935.jpg
+      - photo: PC047906
+        origin: ~/photos/26.12 DC/stitches/PC047905-7912_capitol-dome-black-sky.jpg
+  - photos: PC058047
+    location: "Washington, D.C."
+    date: 2026-12-05 13:35
+    stack:
+      - photo: PC058047
+        origin: ~/photos/26.12 DC/edits/PC058047-2.jpg
+      - photo: DSDF1257
+        origin: ~/photos/26.12 DC/edits/DSDF1257.jpg
+  - photos: DSDF1073
+    location: "Washington, D.C."
+    date: 2026-12-05 11:52
+    stack:
+      - photo: DSDF1073
+        origin: ~/photos/26.12 DC/edits/DSDF1073.jpg
+      - photo: DSDF1163
+        origin: ~/photos/26.12 DC/edits/DSDF1163.jpg
+  - photos: DSDF1000
+    location: "Washington, D.C."
+    date: 2026-12-05 09:51
+    stack:
+      - photo: DSDF1000
+        origin: ~/photos/26.12 DC/edits/DSDF1000.jpg
+      - photo: DSDF0991
+        origin: ~/photos/26.12 DC/edits/DSDF0991.jpg
+  - photo: DSDF0730
+    origin: ~/photos/26.12 DC/edits/DSDF0730.jpg
+    location: "Washington, D.C."
+    date: 2026-12-05 07:15
+  - photos: DSDF0639
+    location: "Washington, D.C."
+    date: 2026-12-04 16:25
+    stack:
+      - photo: DSDF0639
+        origin: ~/photos/26.12 DC/edits/DSDF0639.jpg
+      - photo: DSDF0664
+        origin: ~/photos/26.12 DC/edits/DSDF0664.jpg
+  - photo: DSDF0581
+    origin: ~/photos/26.12 NYC/edits/DSDF0581-ESB-Composite.jpg
+    location: New York
+    date: 2026-12-04 11:34
+  - photo: DSDF0540
+    origin: ~/photos/26.12 NYC/edits/DSDF0540.jpg
+    location: New York
+    date: 2026-12-04 11:22
+  - photos: DSDF0262
+    location: New York
+    date: 2026-12-04 09:54
+    stack:
+      - photo: DSDF0262
+        origin: ~/photos/26.12 NYC/edits/DSDF0262.jpg
+      - photo: DSDF0224
+        origin: ~/photos/26.12 NYC/edits/DSDF0224.jpg
+      - photo: DSDF0117
+        origin: ~/photos/26.12 NYC/edits/DSDF0117.jpg
+      - photo: DSDF0129
+        origin: ~/photos/26.12 NYC/edits/DSDF0129-3.jpg
+  - photos: DSCF0015
+    location: New York
+    date: 2026-11-30 19:10
+    stack:
+      - photo: DSCF0015
+        origin: ~/photos/26.12 NYC/edits/DSCF0015.jpg
+      - photo: DSCF0044
+        origin: ~/photos/26.12 NYC/edits/DSCF0044.jpg
+      - photo: DSCF0076
+        origin: ~/photos/26.12 NYC/edits/DSCF0076.jpg
+  - photos: DSCF9965
+    location: New York
+    date: 2026-11-30 18:46
+    stack:
+      - photo: DSCF9965
+        origin: ~/photos/26.12 NYC/edits/DSCF9965.jpg
+      - photo: DSCF9976
+        origin: ~/photos/26.12 NYC/edits/DSCF9976.jpg
+  - photo: DSCF9924
+    origin: ~/photos/26.12 NYC/edits/DSCF9924.jpg
+    location: New York
+    date: 2026-11-30 17:38
+  - photos: DSCF9863
+    location: New York
+    date: 2026-11-30 14:13
+    stack:
+      - photo: DSCF9863
+        origin: ~/photos/26.12 NYC/edits/DSCF9863.jpg
+      - photo: PB307816
+        origin: ~/photos/.agy/v3_masters/PB307816_fidi_twilight_master.jpg
+      - photo: PB307838
+        origin: ~/photos/26.12 NYC/edits/PB307838.jpg
+      - photo: PB307803
+        origin: ~/photos/26.12 NYC/edits/PB307803.jpg
+  - photos: PB307778
+    location: New York
+    date: 2026-11-30 13:32
+    stack:
+      - photo: PB307778
+        origin: ~/photos/26.12 NYC/edits/PB307778.jpg
+      - photo: PB307801
+        origin: ~/photos/26.12 NYC/edits/PB307801.jpg
+      - photo: PB307764
+        origin: ~/photos/26.12 NYC/edits/PB307764.jpg
+  - photo: PB307754
+    origin: ~/photos/26.12 NYC/edits/PB307754.jpg
+    location: New York
+    date: 2026-11-30 13:29
+  - photos: PB307742
+    location: New York
+    date: 2026-11-30 13:23
+    stack:
+      - photo: PB307742
+        origin: ~/photos/26.12 NYC/edits/PB307742.jpg
+      - photo: PB307725
+        origin: ~/photos/26.12 NYC/edits/PB307725.jpg
+  - photos: PB307735
+    location: New York
+    date: 2026-11-30 13:23
+    stack:
+      - photo: PB307735
+        origin: ~/photos/26.12 NYC/edits/PB307735.jpg
+      - photo: DSCF9804
+        origin: ~/photos/26.12 NYC/edits/DSCF9804-HDR-3.jpg
+  - photos: PB297609
+    location: Boston
+    date: 2026-11-29 12:39
+    stack:
+      - photo: PB297609
+        origin: ~/photos/26.11 Boston/edits/PB297609.jpg
+      - photo: PB297605
+        origin: ~/photos/26.11 Boston/edits/PB297605-3.jpg
+  - photos: DSCF9744
+    location: Boston
+    date: 2026-11-29 11:23
+    stack:
+      - photo: DSCF9744
+        origin: ~/photos/26.11 Boston/edits/DSCF9744.jpg
+      - photo: DSCF9701
+        origin: ~/photos/26.11 Boston/edits/DSCF9701.jpg
+  - photos: DSCF9464
+    location: Boston
+    date: 2026-11-29 10:16
+    stack:
+      - photo: DSCF9464
+        origin: ~/photos/26.11 Boston/edits/DSCF9464.jpg
+      - photo: DSCF9432
+        origin: ~/photos/26.11 Boston/edits/DSCF9432.jpg
+  - photo: DSCF9221
+    origin: ~/photos/26.11 Boston/edits/DSCF9221.jpg
+    location: Boston
+    date: 2026-11-28 19:05
+  - photos: DSCF9079
+    location: Cambridge
+    date: 2026-11-28 13:58
+    stack:
+      - photo: DSCF9079
+        origin: ~/photos/26.11 Boston/edits/DSCF9079.jpg
+      - photo: DSCF9098
+        origin: ~/photos/26.11 Boston/edits/DSCF9098.jpg
+  - photos: DSCF9030
+    location: Cambridge
+    date: 2026-11-28 12:45
+    stack:
+      - photo: DSCF9030
+        origin: ~/photos/26.11 Boston/edits/DSCF9030.jpg
+      - photo: DSCF9075
+        origin: ~/photos/26.11 Boston/edits/DSCF9075.jpg
+      - photo: DSCF8962
+        origin: ~/photos/26.11 Boston/edits/DSCF8962.jpg
+  - photos: DSCF8887
+    location: Cambridge
+    date: 2026-11-28 11:38
+    stack:
+      - photo: DSCF8887
+        origin: ~/photos/26.11 Boston/edits/DSCF8887.jpg
+      - photo: DSCF8943
+        origin: ~/photos/26.11 Boston/edits/DSCF8943.jpg
+      - photo: DSCF8845
+        origin: ~/photos/26.11 Boston/edits/DSCF8845.jpg
+  - photo: DSCF8545
+    origin: ~/photos/26.11 Boston/edits/DSCF8545.jpg
+    location: Boston
+    date: 2026-11-28 09:02
+  - photos: DSCF8439
+    location: Boston
+    date: 2026-11-27 16:12
+    stack:
+      - photo: DSCF8439
+        origin: ~/photos/26.11 Boston/edits/DSCF8439.jpg
+      - photo: DSCF8393
+        origin: ~/photos/26.11 Boston/edits/DSCF8393.jpg
+  - photos: DSCF8155
+    location: Boston
+    date: 2026-11-27 13:00
+    stack:
+      - photo: DSCF8155
+        origin: ~/photos/26.11 Boston/edits/DSCF8155.jpg
+      - photo: DSCF8157
+        origin: ~/photos/26.11 Boston/edits/DSCF8157.jpg
+      - photo: DSCF8186
+        origin: ~/photos/26.11 Boston/edits/DSCF8186.jpg
+  - photos: DSCF8104
+    location: Boston
+    date: 2026-11-27 09:44
+    stack:
+      - photo: DSCF8104
+        origin: ~/photos/26.11 Boston/edits/DSCF8104.jpg
+      - photo: DSCF8096
+        origin: ~/photos/26.11 Boston/edits/DSCF8096.jpg
+      - photo: DSCF8064
+        origin: ~/photos/26.11 Boston/edits/DSCF8064.jpg
+      - photo: DSCF8030
+        origin: ~/photos/26.11 Boston/edits/DSCF8030.jpg
+  - photo: DSCF7962
+    origin: ~/photos/26.11 Misc/edits/DSCF7962.jpg
+    location: Santa Cruz
+    date: 2026-11-20 16:53
+    reddit:
+      - post: 1y6v6od
+        sub: r/itookapicture
+  - photo: PB137218
+    origin: ~/photos/26.11 Misc/edits/PB137218.jpg
+    location: Santa Cruz Mountains
+    date: 2026-11-13 14:51
+  - photo: PB137215
+    origin: ~/photos/26.11 Misc/edits/PB137215.jpg
+    location: Santa Cruz Mountains
+    date: 2026-11-13 14:51
+    reddit:
+      - post: 1y61nbn
+        sub: r/FoggyPics
+  - photo: DSCF7747
+    origin: ~/photos/26.11 Knoxville/edits/DSCF7747.jpg
+    location: Dallas–Fort Worth
+    date: 2026-11-09 17:43
+  - photos: DSCF7623
     location: Knoxville
     date: 2026-11-09 14:01
-  - photo: DSCF7583
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7583.JPG
-    location: Knoxville
-    date: 2026-11-09 13:50
-    ig: Df-LXFJmlwo
-  - photo: DSCF7582
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7582.JPG
-    location: Knoxville
-    date: 2026-11-09 13:50
-  - photos: DSCF7574
-    location: Knoxville
-    date: 2026-11-09 13:47
     stack:
+      - photo: DSCF7623
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7623.jpg
+        ig: Df-LXFJmlwo
+        reddit:
+          - post: 1y18apj
+            sub: r/Knoxville
+          - post: 1y6v60o
+            sub: r/ArchitecturalRevival
+      - photo: DSCF7583
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7583.jpg
+        ig: Df-LXFJmlwo
+        reddit:
+          - post: 1y18apj
+            sub: r/Knoxville
+          - post: 1y6v60o
+            sub: r/ArchitecturalRevival
+  - photos: DSCF7582
+    location: Knoxville
+    date: 2026-11-09 13:50
+    stack:
+      - photo: DSCF7582
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7582-3.jpg
+        reddit:
+          - post: 1y18apj
+            sub: r/Knoxville
       - photo: DSCF7574
-        origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7574.JPG
-      - photo: DSCF7565
-        origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7565.JPG
-  - photo: DSCF7568
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7568.JPG
-    location: Knoxville
-    date: 2026-11-09 13:46
-  - photo: DSCF7552
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7552.JPG
-    location: Knoxville
-    date: 2026-11-09 13:45
-  - photo: DSCF7559
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7559.JPG
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7574.jpg
+      - photo: DSCF7660
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7660.jpg
+        reddit:
+          - post: 1y18apj
+            sub: r/Knoxville
+          - post: 1y6v60o
+            sub: r/ArchitecturalRevival
+  - photos: DSCF7559
     location: Knoxville
     date: 2026-11-09 13:45
-    reddit:
-      - post: 1y3oim8
-        sub: r/streetphotography
-      - post: 1y1yauw
-        sub: r/x100vi
-  - photo: DSCF7537
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7537.JPG
-    location: Knoxville
-    date: 2026-11-09 13:42
-  - photo: DSCF7528
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7528.JPG
-    location: Knoxville
-    date: 2026-11-09 13:41
-  - photo: DSCF7520
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7520.JPG
-    location: Knoxville
-    date: 2026-11-09 13:39
-  - photo: DSCF7510
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7510.JPG
-    location: Knoxville
-    date: 2026-11-09 13:36
-  - photo: DSCF7507
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7507.JPG
+    stack:
+      - photo: DSCF7559
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7559-2.jpg
+        reddit:
+          - post: 1y3oim8
+            sub: r/streetphotography
+          - post: 1y1yauw
+            sub: r/x100vi
+      - photo: DSCF7552
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7552.jpg
+      - photo: DSCF7696
+        origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7696.JPG
+  - photos: DSCF7504
     location: Knoxville
     date: 2026-11-09 13:34
-  - photo: DSCF7504
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7504.JPG
-    location: Knoxville
-    date: 2026-11-09 13:34
-  - photo: DSCF7499
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7499.JPG
-    location: Knoxville
-    date: 2026-11-09 13:33
-  - photo: DSCF7497
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7497.JPG
-    location: Knoxville
-    date: 2026-11-09 13:33
-  - photo: DSCF7493
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7493.JPG
-    location: Knoxville
-    date: 2026-11-09 13:33
-  - photo: DSCF7482
-    origin: ~/photos/26.11 Knoxville/5 Downtown/jpeg/DSCF7482.JPG
-    location: Knoxville
-    date: 2026-11-09 13:30
-  - photo: DSCF7623
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7623.jpg
-    location: Knoxville
-    date: 2026-11-09 11:01
-    ig: Df-LXFJmlwo
-    reddit:
-      - post: 1y18apj
-        sub: r/Knoxville
-  - photo: DSCF7433
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7433-2.jpg
+    stack:
+      - photo: DSCF7504
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7504_4x5.jpg
+      - photo: DSCF7499
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7499_4x5.jpg
+  - photos: DSCF7433
     location: Great Smoky Mountains
     date: 2026-11-08 14:34
-    ig: Df6mlUGG7hu
-    reddit:
-      - post: 1xyolta
-        sub: r/mountains
-  - photo: DSCF7415
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7415-3.jpg
-    location: Great Smoky Mountains
-    date: 2026-11-08 14:32
-    ig: Df6mlUGG7hu
-  - photo: DSCF7383
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7383.jpg
+    stack:
+      - photo: DSCF7433
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7433-2.jpg
+        ig: Df6mlUGG7hu
+        reddit:
+          - post: 1xyolta
+            sub: r/mountains
+      - photo: DSCF7415
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7415-3.jpg
+        ig: Df6mlUGG7hu
+      - photo: DSCF7356
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7356-3-16x9.jpg
+        ig: Df6mlUGG7hu
+        reddit:
+          - post: 1y18dfr
+            sub: r/EarthPorn
+  - photos: DSCF7383
     location: Great Smoky Mountains
     date: 2026-11-08 14:25
-    ig: Df6mlUGG7hu
-    reddit:
-      - post: 1y0doyp
-        sub: r/fujifilm
-      - post: 1xwl1hd
-        sub: r/Appalachia
-      - post: 1xwkyxe
-        sub: r/NationalPark
-      - post: 1xwb034
-        sub: r/Autumn
-      - post: 1xwamz9
-        sub: r/AutumnPorn
-  - photo: DSCF7356
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7356-3-16x9.jpg
-    location: Great Smoky Mountains
-    date: 2026-11-08 14:18
-    ig: Df6mlUGG7hu
-    reddit:
-      - post: 1y18dfr
-        sub: r/EarthPorn
+    stack:
+      - photo: DSCF7383
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7383.jpg
+        ig: Df6mlUGG7hu
+        reddit:
+          - post: 1y0doyp
+            sub: r/fujifilm
+          - post: 1xwl1hd
+            sub: r/Appalachia
+          - post: 1xwkyxe
+            sub: r/NationalPark
+          - post: 1xwb034
+            sub: r/Autumn
+          - post: 1xwamz9
+            sub: r/AutumnPorn
+          - post: 1y61mkn
+            sub: r/walkingpics
+      - photo: DSCF7265
+        origin: ~/photos/26.11 Knoxville/edits/DSCF7265.jpg
+        ig: Df6mlUGG7hu
+        reddit:
+          - post: 1y61mkn
+            sub: r/walkingpics
+          - post: 1y0doyp
+            sub: r/fujifilm
+      - photo: DSCF7225
+        origin: ~/photos/26.11 Knoxville/4 Cades Cove/jpeg/DSCF7225.JPG
+        ig: Df6mlUGG7hu
   - photo: DSCF7296
     origin: ~/photos/26.11 Knoxville/4 Cades Cove/jpeg/DSCF7296.JPG
     location: Great Smoky Mountains
     date: 2026-11-08 14:09
-    ig: Df6mlUGG7hu
-  - photo: DSCF7265
-    origin: ~/photos/26.11 Knoxville/edits/DSCF7265.jpg
-    location: Great Smoky Mountains
-    date: 2026-11-08 14:04
-    ig: Df6mlUGG7hu
-  - photo: DSCF7225
-    origin: ~/photos/26.11 Knoxville/4 Cades Cove/jpeg/DSCF7225.JPG
-    location: Great Smoky Mountains
-    date: 2026-11-08 13:16
     ig: Df6mlUGG7hu
   - photo: DSC00055
     origin: ~/photos/26.11 Knoxville/1 Trip/jpeg/DSC00055.JPG
@@ -184,64 +558,37 @@ contents:
     origin: ~/photos/26.11 LA/edits/DSCF6647.jpg
     location: San Luis Obispo
     date: 2026-11-03 13:02
-  - photo: DSCF6589
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6589.jpg
-    location: New York
-    date: 2026-10-26 14:09
-  - photo: DSCF6546
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6546.jpg
-    location: New York
-    date: 2026-10-26 13:48
-  - photo: DSCF6541
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6541.jpg
-    location: New York
-    date: 2026-10-26 13:45
-  - photos: DSCF6513
-    location: New York
-    date: 2026-10-26 12:10
-    stack:
-      - photo: DSCF6513
-        origin: ~/photos/26.10 New York Trip/edits/DSCF6513.jpg
-      - photo: DSCF6505
-        origin: ~/photos/26.10 New York Trip/edits/DSCF6505.jpg
-  - photo: DSCF6510
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6510-2.jpg
-    location: New York
-    date: 2026-10-26 12:01
-  - photo: DSCF6492
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6492.jpg
+  - photo: DSCF6613
+    origin: ~/photos/26.11 LA/edits/DSCF6613.jpg
+    location: Santa Ynez Valley
+    date: 2026-11-03 10:54
+  - photos: DSCF6492
     location: New York
     date: 2026-10-26 11:58
-    ig: DfbuSBym8CY
-    reddit:
-      - post: 1xsws3h
-        sub: r/ReadingNook
-      - post: 1xqdqsp
-        sub: r/itookapicture
-      - post: 1xo3an4
-        sub: r/CozyPlaces
-  - photo: DSCF6468
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6468.jpg
-    location: New York
-    date: 2026-10-26 11:53
-  - photo: DSCF6452
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6452.jpg
-    location: New York
-    date: 2026-10-26 11:49
-  - photo: DSCF6437
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6437.jpg
-    location: New York
-    date: 2026-10-26 11:46
-    ig: DfbuSBym8CY
-    reddit:
-      - post: 1xvmsp1
-        sub: r/streetphotography
-      - post: 1y1ya7b
-        sub: r/nycpics
-  - photo: DSCF6419
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6419.jpg
-    location: New York
-    date: 2026-10-26 11:44
+    stack:
+      - photo: DSCF6492
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6492.jpg
+        ig: DfbuSBym8CY
+        reddit:
+          - post: 1xsws3h
+            sub: r/ReadingNook
+          - post: 1xqdqsp
+            sub: r/itookapicture
+          - post: 1xo3an4
+            sub: r/CozyPlaces
+      - photo: DSCF6437
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6437.jpg
+        ig: DfbuSBym8CY
+        reddit:
+          - post: 1xvmsp1
+            sub: r/streetphotography
+          - post: 1y1ya7b
+            sub: r/nycpics
+      - photo: DSCF6369
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6369.jpg
+        reddit:
+          - post: 1y7q9pa
+            sub: r/nycrail
   - photo: PA267141
     origin: ~/photos/26.10 New York Trip/edits/PA267141.jpg
     location: New York
@@ -252,34 +599,28 @@ contents:
         sub: r/minimalistphotography
       - post: 1xtzv3d
         sub: r/itookapicture
-  - photo: PA266883
-    origin: ~/photos/26.10 New York Trip/edits/PA266883.jpg
+  - photos: PA266883
     location: New York
     date: 2026-10-26 09:24
-  - photo: PA266504
-    origin: ~/photos/26.10 New York Trip/edits/PA266504.jpg
-    location: New York
-    date: 2026-10-26 09:02
-    ig: DfnhrFXEhjh
-  - photo: PA266416
-    origin: ~/photos/26.10 New York Trip/edits/PA266416-2.jpg
-    location: New York
-    date: 2026-10-26 08:57
-  - photo: PA266376
-    origin: ~/photos/26.10 New York Trip/edits/PA266376.jpg
+    stack:
+      - photo: PA266883
+        origin: ~/photos/26.10 New York Trip/edits/PA266883-2.jpg
+      - photo: PA266416
+        origin: ~/photos/26.10 New York Trip/edits/PA266416-2.jpg
+        reddit:
+          - post: 1xnuyc9
+            sub: r/streetphotography
+  - photos: PA266376
     location: New York
     date: 2026-10-26 08:53
-    reddit:
-      - post: 1xmzb6m
-        sub: r/CityPorn
-  - photo: PA266314
-    origin: ~/photos/26.10 New York Trip/edits/PA266314.jpg
-    location: New York
-    date: 2026-10-26 08:48
-  - photo: PA266267
-    origin: ~/photos/26.10 New York Trip/edits/PA266267.jpg
-    location: New York
-    date: 2026-10-26 08:47
+    stack:
+      - photo: PA266376
+        origin: ~/photos/26.10 New York Trip/edits/PA266376.jpg
+        reddit:
+          - post: 1xmzb6m
+            sub: r/CityPorn
+      - photo: PA266314
+        origin: ~/photos/26.10 New York Trip/edits/PA266314.jpg
   - photos: PA266111
     location: New York
     date: 2026-10-26 08:34
@@ -296,40 +637,23 @@ contents:
         origin: ~/photos/26.10 New York Trip/edits/PA266228.jpg
       - photo: PA266440
         origin: ~/photos/26.10 New York Trip/edits/PA266440.jpg
-  - photos: PA265992
-    location: New York
-    date: 2026-10-26 08:23
-    stack:
-      - photo: PA265992
-        origin: ~/photos/26.10 New York Trip/edits/PA265992.jpg
-      - photo: PA266246
-        origin: ~/photos/26.10 New York Trip/edits/PA266246.jpg
-  - photo: PA265986
-    origin: ~/photos/26.10 New York Trip/edits/PA265986-2.jpg
-    location: New York
-    date: 2026-10-26 08:22
-  - photo: PA265959
-    origin: ~/photos/26.10 New York Trip/edits/PA265959.jpg
+      - photo: PA266504
+        origin: ~/photos/26.10 New York Trip/edits/PA266504.jpg
+        ig: DfnhrFXEhjh
+        reddit:
+          - post: 1y6v65s
+            sub: r/paths
+  - photos: PA265959
     location: New York
     date: 2026-10-26 08:18
-    reddit:
-      - post: 1xo3ae0
-        sub: r/ArchitecturePorn
-  - photo: PA265884
-    origin: ~/photos/26.10 New York Trip/edits/PA265884.jpg
-    location: New York
-    date: 2026-10-26 07:55
-  - photo: PA255874
-    origin: ~/photos/26.10 New York Trip/edits/PA255874.jpg
-    location: Hudson Valley
-    date: 2026-10-25 16:59
-  - photo: PA255817
-    origin: ~/photos/26.10 New York Trip/edits/PA255817.jpg
-    location: Hudson Valley
-    date: 2026-10-25 16:03
-    reddit:
-      - post: 1xtzyiq
-        sub: r/natureporn
+    stack:
+      - photo: PA265959
+        origin: ~/photos/26.10 New York Trip/edits/PA265959.jpg
+        reddit:
+          - post: 1xo3ae0
+            sub: r/ArchitecturePorn
+      - photo: PA265884
+        origin: ~/photos/26.10 New York Trip/edits/PA265884.jpg
   - photos: PA255786
     location: Hudson Valley
     date: 2026-10-25 16:02
@@ -340,54 +664,39 @@ contents:
         reddit:
           - post: 1xo3a9o
             sub: r/hudsonvalley
+      - photo: PA255817
+        origin: ~/photos/26.10 New York Trip/edits/PA255817.jpg
+        reddit:
+          - post: 1xtzyiq
+            sub: r/natureporn
       - photo: PA255806
         origin: ~/photos/26.10 New York Trip/edits/PA255806.jpg
-  - photo: DSCF6288
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6288.jpg
-    location: Hudson Valley
-    date: 2026-10-25 15:57
-  - photos: DSCF6256
-    location: Hudson Valley
-    date: 2026-10-25 15:09
-    stack:
-      - photo: DSCF6256
-        origin: ~/photos/26.10 New York Trip/edits/DSCF6256.jpg
-      - photo: DSCF6246
-        origin: ~/photos/26.10 New York Trip/edits/DSCF6246.jpg
-  - photo: DSCF6222
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6222.jpg
+  - photos: DSCF6222
     location: Hudson Valley
     date: 2026-10-25 14:32
-    ig: DfF6EhrEjNG
-    reddit:
-      - post: 1y0dpa6
-        sub: r/Autumn
-  - photo: PA255750
-    origin: ~/photos/26.10 New York Trip/edits/PA255750.jpg
-    location: Hudson Valley
-    date: 2026-10-25 14:30
-  - photo: PA255745
-    origin: ~/photos/26.10 New York Trip/edits/PA255745_autumn.jpg
-    location: Hudson Valley
-    date: 2026-10-25 14:29
-    ig: DfF6EhrEjNG
-    reddit:
-      - post: 1y0dp19
-        sub: r/marijuanaenthusiasts
-  - photo: DSCF6163
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6163.jpg
-    location: Hudson Valley
-    date: 2026-10-25 13:48
-    ig: DfF5AILko34
-    reddit:
-      - post: 1xo3v8p
-        sub: r/CemeteryPorn
-  - photos: PA255635
-    location: Hudson Valley
-    date: 2026-10-25 12:55
     stack:
-      - photo: PA255635
-        origin: ~/photos/26.10 New York Trip/edits/PA255635.jpg
+      - photo: DSCF6222
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6222.jpg
+        ig: DfF6EhrEjNG
+        reddit:
+          - post: 1y0dpa6
+            sub: r/Autumn
+      - photo: PA255745
+        origin: ~/photos/26.10 New York Trip/edits/PA255745_autumn.jpg
+        ig: DfF6EhrEjNG
+        reddit:
+          - post: 1y0dp19
+            sub: r/marijuanaenthusiasts
+      - photo: DSCF6163
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6163.jpg
+        ig: DfF5AILko34
+        reddit:
+          - post: 1xo3v8p
+            sub: r/CemeteryPorn
+  - photos: PA255634
+    location: Hudson Valley
+    date: 2026-10-25 12:54
+    stack:
       - photo: PA255634
         origin: ~/photos/26.10 New York Trip/edits/PA255634.jpg
         ig: DfF6EhrEjNG
@@ -398,8 +707,8 @@ contents:
             sub: r/MostBeautiful
           - post: 1xj27dn
             sub: r/Lighthouses
-      - photo: DSCF6085
-        origin: ~/photos/26.10 New York Trip/edits/DSCF6085.jpg
+      - photo: PA255635
+        origin: ~/photos/26.10 New York Trip/edits/PA255635.jpg
   - photo: PA245602
     origin: ~/photos/26.10 New York Trip/edits/PA245602.jpg
     location: New York
@@ -412,22 +721,6 @@ contents:
         sub: r/TheNightFeeling
       - post: 1xmz3x6
         sub: r/ArtDeco
-  - photo: DSCF6051
-    origin: ~/photos/26.10 New York Trip/edits/DSCF6051.jpg
-    location: New York
-    date: 2026-10-24 17:06
-  - photo: PA245485
-    origin: ~/photos/26.10 New York Trip/edits/PA245485.jpg
-    location: New York
-    date: 2026-10-24 16:26
-    ig: DfEObwylG4M
-    reddit:
-      - post: 1y2ov6k
-        sub: r/Autumn
-      - post: 1xp3uk0
-        sub: r/MostBeautiful
-      - post: 1xnut4x
-        sub: r/natureisbeautiful
   - photos: PA245452
     location: New York
     date: 2026-10-24 16:22
@@ -442,127 +735,94 @@ contents:
             sub: r/AutumnPorn
       - photo: PA245446
         origin: ~/photos/26.10 New York Trip/edits/PA245446.jpg
-      - photo: PA245444
-        origin: ~/photos/26.10 New York Trip/edits/PA245444.jpg
-  - photo: PA245432
-    origin: ~/photos/26.10 New York Trip/edits/PA245432.jpg
-    location: New York
-    date: 2026-10-24 16:18
-  - photos: DSCF5928
-    location: New York
-    date: 2026-10-24 16:13
-    stack:
-      - photo: DSCF5928
-        origin: ~/photos/26.10 New York Trip/edits/DSCF5928-2.jpg
-      - photo: PA245390
-        origin: ~/photos/26.10 New York Trip/edits/PA245390-2.jpg
+      - photo: PA245432
+        origin: ~/photos/26.10 New York Trip/edits/PA245432.jpg
+      - photo: PA245485
+        origin: ~/photos/26.10 New York Trip/edits/PA245485.jpg
         ig: DfEObwylG4M
         reddit:
-          - post: 1xmn6bk
-            sub: r/ArchitecturalRevival
-  - photos: PA245405
+          - post: 1y2ov6k
+            sub: r/Autumn
+          - post: 1xp3uk0
+            sub: r/MostBeautiful
+          - post: 1xnut4x
+            sub: r/natureisbeautiful
+      - photo: DSCF6051
+        origin: ~/photos/26.10 New York Trip/edits/DSCF6051.jpg
+  - photo: PA245390
+    origin: ~/photos/26.10 New York Trip/edits/PA245390-2.jpg
     location: New York
-    date: 2026-10-24 16:08
-    stack:
-      - photo: PA245405
-        origin: ~/photos/26.10 New York Trip/edits/PA245405.jpg
-      - photo: PA245482
-        origin: ~/photos/26.10 New York Trip/edits/PA245482-2.jpg
-  - photo: DSCF5884
-    origin: ~/photos/26.10 New York Trip/edits/DSCF5884.jpg
-    location: New York
-    date: 2026-10-24 15:56
-  - photo: PA245369
-    origin: ~/photos/26.10 New York Trip/edits/PA245369.jpg
-    location: New York
-    date: 2026-10-24 14:16
-  - photos: PA245363
+    date: 2026-10-24 15:57
+    ig: DfEObwylG4M
+    reddit:
+      - post: 1xmn6bk
+        sub: r/ArchitecturalRevival
+      - post: 1y5db3r
+        sub: r/ArchitecturePorn
+  - photos: PA245358
     location: New York
     date: 2026-10-24 14:08
     stack:
-      - photo: PA245363
-        origin: ~/photos/26.10 New York Trip/edits/PA245363-2.jpg
-        reddit:
-          - post: 1xqf2pp
-            sub: r/CityPorn
-      - photo: PA245159
-        origin: ~/photos/26.10 New York Trip/edits/PA245159.jpg
-        reddit:
-          - post: 1xyoo3u
-            sub: r/skyscrapers
       - photo: PA245358
         origin: ~/photos/26.10 New York Trip/edits/PA245358-2.jpg
         reddit:
           - post: 1xkfk26
             sub: r/itookapicture
-  - photo: PA245340
-    origin: ~/photos/26.10 New York Trip/edits/PA245340-2.jpg
+      - photo: PA245363
+        origin: ~/photos/26.10 New York Trip/edits/PA245363-2.jpg
+        reddit:
+          - post: 1xqf2pp
+            sub: r/CityPorn
+  - photos: PA245340
     location: New York
     date: 2026-10-24 13:53
-    ig: Dfk8fhIATne
-    reddit:
-      - post: 1xr6cgf
-        sub: r/itookapicture
-      - post: 1xmymva
-        sub: r/MostBeautiful
-  - photo: PA245320
-    origin: ~/photos/26.10 New York Trip/edits/PA245320-C.jpg
-    location: New York
-    date: 2026-10-24 13:50
-  - photo: PA245232
-    origin: ~/photos/26.10 New York Trip/edits/PA245232.jpg
-    location: New York
-    date: 2026-10-24 13:36
-  - photo: PA245173
-    origin: ~/photos/26.10 New York Trip/edits/PA245173-2.jpg
+    stack:
+      - photo: PA245340
+        origin: ~/photos/26.10 New York Trip/edits/PA245340-2.jpg
+        ig: Dfk8fhIATne
+        reddit:
+          - post: 1xr6cgf
+            sub: r/itookapicture
+          - post: 1xmymva
+            sub: r/MostBeautiful
+      - photo: PA245320
+        origin: ~/photos/26.10 New York Trip/edits/PA245320-C.jpg
+  - photos: PA245173
     location: New York
     date: 2026-10-24 13:21
-    ig: DfdcqTJGp1J
-    reddit:
-      - post: 1xqdxbn
-        sub: r/ArtDeco
-      - post: 1y18dcf
-        sub: r/ArchitecturalRevival
-  - photo: PA245152
-    origin: ~/photos/26.10 New York Trip/edits/PA245152.jpg
-    location: New York
-    date: 2026-10-24 13:18
-  - photo: PA245115
-    origin: ~/photos/26.10 New York Trip/edits/PA245115.jpg
-    location: New York
-    date: 2026-10-24 13:05
-  - photo: PA245061
-    origin: ~/photos/26.10 New York Trip/edits/PA245061.jpg
-    location: New York
-    date: 2026-10-24 12:52
-  - photos: PA245056
-    location: New York
-    date: 2026-10-24 12:51
     stack:
-      - photo: PA245056
-        origin: ~/photos/26.10 New York Trip/edits/PA245056-2.jpg
-      - photo: PA245004
-        origin: ~/photos/26.10 New York Trip/edits/PA245004-3-3.jpg
-  - photo: PA244931
-    origin: ~/photos/26.10 New York Trip/edits/PA244931-3.jpg
-    location: New York
-    date: 2026-10-24 12:16
+      - photo: PA245173
+        origin: ~/photos/26.10 New York Trip/edits/PA245173-2.jpg
+        ig: DfdcqTJGp1J
+        reddit:
+          - post: 1xqdxbn
+            sub: r/ArtDeco
+          - post: 1y18dcf
+            sub: r/ArchitecturalRevival
+      - photo: PA245174
+        origin: ~/photos/26.10 New York Trip/edits/PA245174.jpg
+      - photo: PA245159
+        origin: ~/photos/26.10 New York Trip/edits/PA245159.jpg
+        reddit:
+          - post: 1xyoo3u
+            sub: r/skyscrapers
+      - photo: PA245232
+        origin: ~/photos/26.10 New York Trip/edits/PA245232.jpg
   - photo: PA244938
     origin: ~/photos/26.10 New York Trip/edits/PA244938-2.jpg
     location: New York
     date: 2026-10-24 12:16
+    reddit:
+      - post: 1xnuyc9
+        sub: r/streetphotography
   - photo: PA244824
     origin: ~/photos/26.10 New York Trip/edits/PA244824.jpg
     location: New York
     date: 2026-10-24 11:50
-  - photo: PA244783
-    origin: ~/photos/26.10 New York Trip/edits/PA244783.jpg
-    location: New York
-    date: 2026-10-24 11:41
-  - photo: PA244775
-    origin: ~/photos/26.10 New York Trip/edits/PA244775-A-3.jpg
-    location: New York
-    date: 2026-10-24 11:40
+  - photo: DSCF5635
+    origin: ~/photos/26.10 New York Trip/edits/DSCF5635-i-2.jpg
+    location: Canyonlands
+    date: 2026-10-23 15:26
   - photo: PA234642
     origin: ~/photos/26.10 New York Trip/edits/PA234642-i.jpg
     location: Appalachia
@@ -571,11 +831,21 @@ contents:
     reddit:
       - post: 1xmyp58
         sub: r/itookapicture
-  - photo: DSCF5563
-    origin: ~/photos/26.10.17 Panther/edits/DSCF5563-2.jpg
+  - photos: DSCF5563
     location: Panther Beach
     date: 2026-10-17 18:00
-    ig: Det3tWIm4RE
+    stack:
+      - photo: DSCF5563
+        origin: ~/photos/26.10.17 Panther/edits/DSCF5563-2.jpg
+        ig: Det3tWIm4RE
+      - photo: PA174400
+        origin: ~/photos/26.10.17 Panther/edits/PA174400-2.jpg
+        ig: Det3tWIm4RE
+      - photo: PA174414
+        origin: ~/photos/26.10.17 Panther/edits/PA174414-3.jpg
+        reddit:
+          - post: 1xambj9
+            sub: r/TheNightFeeling
   - photos: PA174380
     location: Panther Beach
     date: 2026-10-17 17:51
@@ -583,15 +853,13 @@ contents:
       - photo: PA174380
         origin: ~/photos/26.10.17 Panther/edits/PA174380.jpg
         ig: DeqgzNzlK5N
-      - photo: PA174400
-        origin: ~/photos/26.10.17 Panther/edits/PA174400.jpg
-        ig: Det3tWIm4RE
-  - photos: PA174343
-    location: Panther Beach
-    date: 2026-10-17 17:50
-    stack:
+      - photo: DSCF5533
+        origin: ~/photos/26.10.17 Panther/edits/DSCF5533.jpg
+        reddit:
+          - post: 1xya8y7
+            sub: r/TheNightFeeling
       - photo: PA174343
-        origin: ~/photos/26.10.17 Panther/edits/PA174343.jpg
+        origin: ~/photos/26.10.17 Panther/edits/PA174343-2.jpg
         ig: DeqgzNzlK5N
         reddit:
           - post: 1xamfi4
@@ -599,7 +867,7 @@ contents:
           - post: 1xd8f7j
             sub: r/MostBeautiful
       - photo: PA174353
-        origin: ~/photos/26.10.17 Panther/edits/PA174353.jpg
+        origin: ~/photos/26.10.17 Panther/edits/PA174353-2.jpg
         ig: DeqgzNzlK5N
   - photos: PA174308
     location: Panther Beach
@@ -611,13 +879,13 @@ contents:
         reddit:
           - post: 1xyaj09
             sub: r/PeacefulSolitude
+          - post: 1y6v4r1
+            sub: r/natureporn
       - photo: PA174281
         origin: ~/photos/26.10.17 Panther/edits/PA174281-2.jpg
         reddit:
           - post: 1xabh0t
             sub: r/itookapicture
-      - photo: PA174297
-        origin: ~/photos/26.10.17 Panther/edits/PA174297.jpg
       - photo: PA174312
         origin: ~/photos/26.10.17 Panther/edits/PA174312-2.jpg
         ig: Det3tWIm4RE
@@ -628,13 +896,6 @@ contents:
             sub: r/CaliforniaPics
           - post: 1xp4cvr
             sub: r/FairytaleasFuck
-  - photo: DSCF5533
-    origin: ~/photos/26.10.17 Panther/edits/DSCF5533.jpg
-    location: Panther Beach
-    date: 2026-10-17 17:37
-    reddit:
-      - post: 1xya8y7
-        sub: r/TheNightFeeling
   - photos: PA174239
     location: Panther Beach
     date: 2026-10-17 17:35
@@ -645,49 +906,34 @@ contents:
       - photo: PA174279
         origin: ~/photos/26.10.17 Panther/edits/PA174279-2.jpg
         ig: DeqgzNzlK5N
-  - photo: PA174142
-    origin: ~/photos/26.10.17 Panther/edits/PA174142.jpg
+  - photos: PA174154
     location: Panther Beach
-    date: 2026-10-17 17:30
-    ig: DeqgOh2FKmv
-  - photos: PA174134
-    location: Panther Beach
-    date: 2026-10-17 17:29
+    date: 2026-10-17 17:31
     stack:
+      - photo: PA174154
+        origin: ~/photos/26.10.17 Panther/edits/PA174154.jpg
+        reddit:
+          - post: 1xbchnd
+            sub: r/minimalistphotography
       - photo: PA174134
         origin: ~/photos/26.10.17 Panther/edits/PA174134.jpg
         ig: DeqgOh2FKmv
         reddit:
           - post: 1y3oik2
             sub: r/atoptics
-      - photo: PA174154
-        origin: ~/photos/26.10.17 Panther/edits/PA174154.jpg
-        reddit:
-          - post: 1xbchnd
-            sub: r/minimalistphotography
-  - photo: PA174096
-    origin: ~/photos/26.10.17 Panther/edits/PA174096.jpg
-    location: Panther Beach
-    date: 2026-10-17 17:26
-    ig: DeqgOh2FKmv
-  - photos: DSCF5485
+      - photo: PA174142
+        origin: ~/photos/26.10.17 Panther/edits/PA174142.jpg
+        ig: DeqgOh2FKmv
+      - photo: PA174147
+        origin: ~/photos/26.10.17 Panther/edits/PA174147.jpg
+      - photo: PA174096
+        origin: ~/photos/26.10.17 Panther/edits/PA174096.jpg
+        ig: DeqgOh2FKmv
+  - photo: DSCF5485
+    origin: ~/photos/26.10.17 Panther/edits/DSCF5485.jpg
     location: Panther Beach
     date: 2026-10-17 17:23
-    stack:
-      - photo: DSCF5485
-        origin: ~/photos/26.10.17 Panther/edits/DSCF5485.jpg
-        ig: Det3tWIm4RE
-      - photo: PA174072
-        origin: ~/photos/26.10.17 Panther/edits/PA174072.jpg
-  - photos: PA174020
-    location: Panther Beach
-    date: 2026-10-17 17:12
-    stack:
-      - photo: PA174020
-        origin: ~/photos/26.10.17 Panther/edits/PA174020-3-3.jpg
-        ig: DeqgOh2FKmv
-      - photo: DSCF5440
-        origin: ~/photos/26.10.17 Panther/edits/DSCF5440.jpg
+    ig: Det3tWIm4RE
   - photos: PA174026
     location: Panther Beach
     date: 2026-10-17 17:12
@@ -698,23 +944,25 @@ contents:
         reddit:
           - post: 1xc2auf
             sub: r/itookapicture
-      - photo: PA173977
-        origin: ~/photos/26.10.17 Panther/edits/PA173977.jpg
+      - photo: PA174020
+        origin: ~/photos/26.10.17 Panther/edits/PA174020-3-3.jpg
         ig: DeqgOh2FKmv
-  - photo: PA174016
-    origin: ~/photos/26.10.17 Panther/edits/PA174016.jpg
+  - photos: PA174016
     location: Panther Beach
     date: 2026-10-17 17:11
-    reddit:
-      - post: 1xqe0hk
-        sub: r/EarthPorn
-  - photos: DSCF5394
-    location: Panther Beach
-    date: 2026-10-17 17:07
     stack:
-      - photo: DSCF5394
-        origin: ~/photos/26.10.17 Panther/edits/DSCF5394.jpg
-        ig: Det3tWIm4RE
+      - photo: PA174016
+        origin: ~/photos/26.10.17 Panther/edits/PA174016.jpg
+        reddit:
+          - post: 1xqe0hk
+            sub: r/EarthPorn
+      - photo: PA173903
+        origin: ~/photos/26.10.17 Panther/edits/PA173903.jpg
+        ig: DeqgOh2FKmv
+  - photos: DSCF5426
+    location: Panther Beach
+    date: 2026-10-17 17:09
+    stack:
       - photo: DSCF5426
         origin: ~/photos/26.10.17 Panther/edits/DSCF5426.jpg
         ig: DeqgOh2FKmv
@@ -731,6 +979,11 @@ contents:
             sub: r/EarthPorn
           - post: 1xiehsy
             sub: r/itookapicture
+          - post: 1y7q8av
+            sub: r/natureisbeautiful
+      - photo: DSCF5394
+        origin: ~/photos/26.10.17 Panther/edits/DSCF5394.jpg
+        ig: Det3tWIm4RE
   - photos: PA173967
     location: Panther Beach
     date: 2026-10-17 16:57
@@ -738,25 +991,19 @@ contents:
       - photo: PA173967
         origin: ~/photos/26.10.17 Panther/edits/PA173967.jpg
         ig: DeqgOh2FKmv
-      - photo: DSCF5357
-        origin: ~/photos/26.10.17 Panther/edits/DSCF5357.jpg
-  - photo: PA173919
-    origin: ~/photos/26.10.17 Panther/edits/PA173919.jpg
-    location: Panther Beach
-    date: 2026-10-17 16:55
-    ig: Det3tWIm4RE
-    reddit:
-      - post: 1xam9fa
-        sub: r/LandscapePhotography
-  - photos: PA173903
-    location: Panther Beach
-    date: 2026-10-17 16:52
-    stack:
-      - photo: PA173903
-        origin: ~/photos/26.10.17 Panther/edits/PA173903.jpg
+      - photo: PA173919
+        origin: ~/photos/26.10.17 Panther/edits/PA173919.jpg
+        ig: Det3tWIm4RE
+        reddit:
+          - post: 1xam9fa
+            sub: r/LandscapePhotography
+      - photo: PA173977
+        origin: ~/photos/26.10.17 Panther/edits/PA173977-2.jpg
         ig: DeqgOh2FKmv
-      - photo: DSCF5306
-        origin: ~/photos/26.10.17 Panther/edits/DSCF5306.jpg
+  - photo: P9133844
+    origin: ~/photos/26.09.13 dtLA/selects/exports/P9133844-2.jpg
+    location: Los Angeles
+    date: 2026-09-13 10:07
   - photo: P9133841
     origin: ~/photos/26.09.13 dtLA/selects/exports/P9133841-2.jpg
     location: Los Angeles
@@ -764,21 +1011,17 @@ contents:
     reddit:
       - post: 1xiencp
         sub: r/ArchitecturalRevival
-  - photo: P9133844
-    origin: ~/photos/26.09.13 dtLA/selects/exports/P9133844-2.jpg
+  - photos: P9133839
     location: Los Angeles
     date: 2026-09-13 10:07
-  - photos: P9133838
-    location: Los Angeles
-    date: 2026-09-13 09:54
     stack:
-      - photo: P9133838
-        origin: ~/photos/26.09.13 dtLA/selects/exports/P9133838-2.jpg
       - photo: P9133839
         origin: ~/photos/26.09.13 dtLA/selects/exports/P9133839-2.jpg
         reddit:
           - post: 1xd8d7k
             sub: r/ArtDeco
+      - photo: P9133838
+        origin: ~/photos/26.09.13 dtLA/selects/exports/P9133838-2.jpg
   - photo: P9133799
     origin: ~/photos/26.09.13 dtLA/selects/exports/P9133799.jpg
     location: Los Angeles
@@ -787,6 +1030,10 @@ contents:
     origin: ~/photos/26.09.13 dtLA/selects/exports/P9133765-2.jpg
     location: Los Angeles
     date: 2026-09-13 09:11
+  - photo: P9133741
+    origin: ~/photos/26.09.13 dtLA/selects/exports/P9133741.jpg
+    location: Los Angeles
+    date: 2026-09-13 09:08
   - photo: P9133729
     origin: ~/photos/26.09.13 dtLA/edits/P9133729-6.jpg
     location: Los Angeles
@@ -810,12 +1057,12 @@ contents:
     location: Los Angeles
     date: 2026-09-13 08:54
   - photo: P9063661
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9063661.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9063661.jpg
     location: Lake Tahoe
     date: 2026-09-06 12:36
     ig: Ddb1V50FNcJ
   - photo: P9063615
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9063615.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9063615.jpg
     location: Lake Tahoe
     date: 2026-09-06 12:07
   - photo: P9063570
@@ -823,15 +1070,15 @@ contents:
     location: Lake Tahoe
     date: 2026-09-06 11:47
   - photo: P9053541
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9053541.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9053541.jpg
     location: Lake Tahoe
     date: 2026-09-05 17:58
   - photo: P9053517
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9053517.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9053517.jpg
     location: Lake Tahoe
     date: 2026-09-05 17:55
   - photo: DSCF5212
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/DSCF5212.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/DSCF5212.jpg
     location: Lake Tahoe
     date: 2026-09-05 17:49
     ig: DdVONkalMm_
@@ -844,19 +1091,22 @@ contents:
       - post: 1xakqoo
         sub: r/natureisbeautiful
   - photo: P9053349
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9053349.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9053349.jpg
     location: Lake Tahoe
     date: 2026-09-05 15:58
     ig: DdPN9xNDwDm
   - photo: P9043151
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9043151.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9043151.jpg
     location: Lake Tahoe
     date: 2026-09-04 15:30
   - photo: P9043031
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9043031.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9043031.jpg
     location: Lake Tahoe
     date: 2026-09-04 15:01
     ig: DdPN9xNDwDm
+    reddit:
+      - post: 1y5danb
+        sub: r/Forest
   - photo: P9042806
     origin: ~/photos/26.09.04 Tahoe/edits/P9042806-2-3.jpg
     location: Lake Tahoe
@@ -870,34 +1120,34 @@ contents:
       - post: 1wf21op
         sub: r/lakeporn
   - photo: P9042545
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042545.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042545.jpg
     location: Lake Tahoe
     date: 2026-09-04 13:22
     ig: DdPN9xNDwDm
   - photo: P9042522
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042522.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042522.jpg
     location: Lake Tahoe
     date: 2026-09-04 13:21
     ig: DdPN9xNDwDm
   - photo: P9042508
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042508-2.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042508-2.jpg
     location: Lake Tahoe
     date: 2026-09-04 13:19
     reddit:
       - post: 1y1ya9y
         sub: r/BirdPhotography
-  - photos: P9042304
+  - photo: P9042304
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042304.jpg
     location: Lake Tahoe
     date: 2026-09-04 12:39
-    stack:
-      - photo: P9042304
-        origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042304.jpg
-        ig: DdPN9xNDwDm
-      - photo: P9042225
-        origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042225.jpg
-        ig: Ddb0P98GiSl
+    ig: DdPN9xNDwDm
+  - photo: P9042225
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042225.jpg
+    location: Lake Tahoe
+    date: 2026-09-04 12:30
+    ig: Ddb0P98GiSl
   - photo: P9042185
-    origin: ~/photos/26.09.04 Tahoe/edits/jpeg/P9042185-2.jpg
+    origin: ~/photos/26.09.04 Tahoe/edits/P9042185-2.jpg
     location: Lake Tahoe
     date: 2026-09-04 09:34
     ig: DdPN9xNDwDm
@@ -943,7 +1193,7 @@ contents:
     location: San José
     date: 2026-08-28 16:35
   - photo: P8281783
-    origin: ~/photos/26.08.28 Lights and Darks/edits/P8281783-2-4.jpg
+    origin: ~/photos/26.08.28 Lights and Darks/edits/P8281783-2-6.jpg
     location: San José
     date: 2026-08-28 11:31
     ig: DcnhaXGGyyM
@@ -987,7 +1237,7 @@ contents:
     location: California coast
     date: 2026-08-14 11:33
   - photo: P8091283
-    origin: ~/photos/26.08.09 Santa Cruz/edits/P8091283.jpg
+    origin: ~/photos/26.08.09 Santa Cruz/edits/P8091283-4.jpg
     location: Santa Cruz
     date: 2026-08-09 19:05
     reddit:
@@ -1001,6 +1251,10 @@ contents:
     origin: ~/photos/26.08.09 Santa Cruz/edits/P8091224.jpg
     location: Santa Cruz
     date: 2026-08-09 17:59
+  - photo: P8091182
+    origin: ~/photos/26.08.09 Santa Cruz/edits/P8091182.jpg
+    location: Santa Cruz
+    date: 2026-08-09 16:42
   - photo: P8091177
     origin: ~/photos/26.08.09 Santa Cruz/edits/P8091177.jpg
     location: Santa Cruz
@@ -1009,6 +1263,10 @@ contents:
     origin: ~/photos/26.08.09 Santa Cruz/edits/P8091167.jpg
     location: Santa Cruz
     date: 2026-08-09 16:29
+  - photo: P8091158
+    origin: ~/photos/26.08.09 Santa Cruz/edits/P8091158.jpg
+    location: Santa Cruz
+    date: 2026-08-09 16:28
   - photo: P8091154
     origin: ~/photos/26.08.09 Santa Cruz/edits/P8091154-3.jpg
     location: Santa Cruz
@@ -1016,10 +1274,6 @@ contents:
     reddit:
       - post: 1vntiwz
         sub: r/itookapicture
-  - photo: P8091158
-    origin: ~/photos/26.08.09 Santa Cruz/edits/P8091158.jpg
-    location: Santa Cruz
-    date: 2026-08-09 16:28
   - photo: P8091124
     origin: ~/photos/26.08.09 Santa Cruz/edits/P8091124.jpg
     location: Santa Cruz
@@ -1050,26 +1304,29 @@ contents:
     origin: ~/photos/26.07.31 HMB/edits/DSCF4940.jpg
     location: Half Moon Bay
     date: 2026-07-31 18:39
+    reddit:
+      - post: 1vdwfv9
+        sub: r/photographs
   - photo: DSCF4938
     origin: ~/photos/26.07.31 HMB/selects/jpeg/DSCF4938.JPG
     location: Half Moon Bay
     date: 2026-07-31 18:38
-  - photo: DSCF4895
-    origin: ~/photos/26.07.31 HMB/edits/DSCF4895.jpg
+  - photos: DSCF4895
     location: Half Moon Bay
     date: 2026-07-31 18:31
-  - photo: DSCF4896
-    origin: ~/photos/26.07.31 HMB/edits/DSCF4896.jpg
-    location: Half Moon Bay
-    date: 2026-07-31 18:31
-  - photo: DSCF4865
-    origin: ~/photos/26.07.31 HMB/edits/DSCF4865.jpg
+    stack:
+      - photo: DSCF4895
+        origin: ~/photos/26.07.31 HMB/edits/DSCF4895.jpg
+      - photo: DSCF4896
+        origin: ~/photos/26.07.31 HMB/edits/DSCF4896.jpg
+  - photos: DSCF4865
     location: Half Moon Bay
     date: 2026-07-31 18:16
-  - photo: DSCF4863
-    origin: ~/photos/26.07.31 HMB/edits/DSCF4863.jpg
-    location: Half Moon Bay
-    date: 2026-07-31 18:14
+    stack:
+      - photo: DSCF4865
+        origin: ~/photos/26.07.31 HMB/edits/DSCF4865.jpg
+      - photo: DSCF4863
+        origin: ~/photos/26.07.31 HMB/edits/DSCF4863.jpg
   - photo: P7280511
     origin: ~/photos/26.07 Misc/edits/P7280511.jpg
     location: San José
@@ -1106,14 +1363,14 @@ contents:
             sub: r/TheNightFeeling
       - photo: P7159162
         origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159162.jpg
-  - photos: P7159073
+  - photo: P7159129
+    origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159129.jpg
+    location: San José
+    date: 2026-07-15 19:55
+  - photo: P7159073
+    origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159073.jpg
     location: San José
     date: 2026-07-15 19:28
-    stack:
-      - photo: P7159073
-        origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159073.jpg
-      - photo: P7159129
-        origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7159129.jpg
   - photo: P7158955
     origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7158955.jpg
     location: San José
@@ -1122,22 +1379,22 @@ contents:
     origin: ~/photos/26.07.15 Rooftop Pizza/edits/P7158879.jpg
     location: San José
     date: 2026-07-15 17:31
-  - photo: P7128852
-    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128852.2-3.jpg
+  - photos: P7128852
     location: San Francisco
     date: 2026-07-12 19:21
-    ig: DazYonlFOaI
-    reddit:
-      - post: 1uwfjr4
-        sub: r/itookapicture
-      - post: 1uwxe8i
-        sub: r/natureisbeautiful
-      - post: 1v0e62p
-        sub: r/calm
-  - photo: P7128846
-    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128846.jpg
-    location: San Francisco
-    date: 2026-07-12 19:21
+    stack:
+      - photo: P7128852
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128852.2-7.jpg
+        ig: DazYonlFOaI
+        reddit:
+          - post: 1uwfjr4
+            sub: r/itookapicture
+          - post: 1uwxe8i
+            sub: r/natureisbeautiful
+          - post: 1v0e62p
+            sub: r/calm
+      - photo: P7128846
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128846.jpg
   - photos: P7128840
     location: San Francisco
     date: 2026-07-12 19:15
@@ -1156,10 +1413,8 @@ contents:
             sub: r/BotanicalPorn
       - photo: P7128818
         origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128818.jpg
-  - photo: P7128841
-    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128841.jpg
-    location: San Francisco
-    date: 2026-07-12 19:15
+      - photo: P7128841
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128841.jpg
   - photo: P7128817
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128817-7.jpg
     location: San Francisco
@@ -1181,7 +1436,7 @@ contents:
     date: 2026-07-12 19:11
     stack:
       - photo: P7128816
-        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128816.jpg
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128816-3.jpg
         ig: DawJ8v_GU_H
         reddit:
           - post: 1uzg6us
@@ -1204,7 +1459,9 @@ contents:
           - post: 1v36ihg
             sub: r/CityPorn
       - photo: P7128737
-        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128737-3.jpg
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128737-4.jpg
+      - photo: P7128766
+        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128766.jpg
   - photo: P7128799
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128799-2.jpg
     location: San Francisco
@@ -1212,10 +1469,6 @@ contents:
     reddit:
       - post: 1uyhc9g
         sub: r/itookapicture
-  - photo: P7128766
-    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128766.jpg
-    location: San Francisco
-    date: 2026-07-12 19:04
   - photo: P7128684
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128684.jpg
     location: San Francisco
@@ -1255,17 +1508,13 @@ contents:
             sub: r/streetphotography
       - photo: P7128578
         origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128578-3.jpg
-  - photos: P7128503
+  - photo: P7128503
+    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128503-3.jpg
     location: San Francisco
     date: 2026-07-12 16:28
-    stack:
-      - photo: P7128503
-        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128503-3.jpg
-        reddit:
-          - post: 1v2bwii
-            sub: r/AccidentalWesAnderson
-      - photo: P7128454
-        origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128454-2.jpg
+    reddit:
+      - post: 1v2bwii
+        sub: r/AccidentalWesAnderson
   - photo: DSCF4752
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/DSCF4752.jpg
     location: San Francisco
@@ -1274,6 +1523,10 @@ contents:
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128460.jpg
     location: San Francisco
     date: 2026-07-12 16:14
+  - photo: P7128454
+    origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128454-2.jpg
+    location: San Francisco
+    date: 2026-07-12 16:12
   - photo: P7128449
     origin: ~/photos/26.07.12 SF Clouds and Colors/edits/P7128449-2.jpg
     location: San Francisco
@@ -1335,39 +1588,47 @@ contents:
         reddit:
           - post: 1v6yxpi
             sub: r/itookapicture
-  - photos: P7047961
+  - photo: P7048156
+    origin: ~/photos/26.07.04 SF/selects/exports/P7048156.jpg
     location: San Francisco
-    date: 2026-07-04 20:11
+    date: 2026-07-04 20:46
+    reddit:
+      - post: 1v0ggf8
+        sub: r/TheNightFeeling
+      - post: 1v9irjk
+        sub: r/itookapicture
+  - photo: P7048128
+    origin: ~/photos/26.07.04 SF/selects/exports/P7048128.jpg
+    location: San Francisco
+    date: 2026-07-04 20:32
+    ig: Dacb4qhFCqO
+    reddit:
+      - post: 1upek7e
+        sub: r/itookapicture
+  - photos: P7048066
+    location: San Francisco
+    date: 2026-07-04 20:28
     stack:
-      - photo: P7047961
-        origin: ~/photos/26.07.04 SF/selects/exports/P7047961.jpg
-        ig: Dad4iTmkt4g
-        reddit:
-          - post: 1uyi0qm
-            sub: r/TheNightFeeling
-          - post: 1v1ur9t
-            sub: r/itookapicture
-      - photo: P7048029
-        origin: ~/photos/26.07.04 SF/selects/exports/P7048029.jpg
-      - photo: P7048070
-        origin: ~/photos/26.07.04 SF/selects/exports/P7048070.jpg
-        ig: Dad4iTmkt4g
       - photo: P7048066
         origin: ~/photos/26.07.04 SF/selects/exports/P7048066.jpg
         ig: Dad2nV0kvJC
-      - photo: P7048128
-        origin: ~/photos/26.07.04 SF/selects/exports/P7048128.jpg
-        ig: Dacb4qhFCqO
-        reddit:
-          - post: 1upek7e
-            sub: r/itookapicture
-      - photo: P7048156
-        origin: ~/photos/26.07.04 SF/selects/exports/P7048156.jpg
-        reddit:
-          - post: 1v0ggf8
-            sub: r/TheNightFeeling
-          - post: 1v9irjk
-            sub: r/itookapicture
+      - photo: P7048070
+        origin: ~/photos/26.07.04 SF/selects/exports/P7048070.jpg
+        ig: Dad4iTmkt4g
+  - photo: P7048029
+    origin: ~/photos/26.07.04 SF/selects/exports/P7048029.jpg
+    location: San Francisco
+    date: 2026-07-04 20:23
+  - photo: P7047961
+    origin: ~/photos/26.07.04 SF/selects/exports/P7047961.jpg
+    location: San Francisco
+    date: 2026-07-04 20:11
+    ig: Dad4iTmkt4g
+    reddit:
+      - post: 1uyi0qm
+        sub: r/TheNightFeeling
+      - post: 1v1ur9t
+        sub: r/itookapicture
   - photo: P7047954
     origin: ~/photos/26.07.04 SF/selects/exports/P7047954.jpg
     location: San Francisco
@@ -1393,6 +1654,10 @@ contents:
     origin: ~/photos/26.07.04 SF/edits/P7047787.jpg
     location: San Francisco
     date: 2026-07-04 17:46
+  - photo: P7047707
+    origin: ~/photos/26.07.04 SF/selects/exports/P7047707.jpg
+    location: San Francisco
+    date: 2026-07-04 17:34
   - photos: P7047621
     location: San Francisco
     date: 2026-07-04 17:20
@@ -1410,15 +1675,11 @@ contents:
     location: San Francisco
     date: 2026-07-04 17:20
     ig: Dal_yB0mhhH
-  - photos: P7047562
+  - photo: P7047562
+    origin: ~/photos/26.07.04 SF/selects/exports/P7047562.jpg
     location: San Francisco
     date: 2026-07-04 16:58
-    stack:
-      - photo: P7047562
-        origin: ~/photos/26.07.04 SF/selects/exports/P7047562.jpg
-        ig: DajdVsiGrFa
-      - photo: P7047707
-        origin: ~/photos/26.07.04 SF/selects/exports/P7047707.jpg
+    ig: DajdVsiGrFa
   - photos: P7047554
     location: San Francisco
     date: 2026-07-04 16:57
@@ -1454,21 +1715,21 @@ contents:
         sub: r/streetphotography
       - post: 1v6okao
         sub: r/itookapicture
-  - photo: P7037352
-    origin: ~/photos/26.07 Misc/edits/P7037352.jpg
+  - photos: P7037348
     location: San Francisco
     date: 2026-07-03 10:59
-    ig: DaWVtNlAZCl
-  - photo: P7037348
-    origin: ~/photos/26.07 Misc/edits/P7037348.jpg
-    location: San Francisco
-    date: 2026-07-03 10:59
-    ig: DaWVtNlAZCl
-    reddit:
-      - post: 1ur9pzd
-        sub: r/itookapicture
-      - post: 1uripmr
-        sub: r/FoggyPics
+    stack:
+      - photo: P7037348
+        origin: ~/photos/26.07 Misc/edits/P7037348.jpg
+        ig: DaWVtNlAZCl
+        reddit:
+          - post: 1ur9pzd
+            sub: r/itookapicture
+          - post: 1uripmr
+            sub: r/FoggyPics
+      - photo: P7037352
+        origin: ~/photos/26.07 Misc/edits/P7037352.jpg
+        ig: DaWVtNlAZCl
   - photo: P6287264
     origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6287264.jpg
     location: Monterey Coast
@@ -1479,6 +1740,15 @@ contents:
         sub: r/minimalistphotography
       - post: 1uj26lz
         sub: r/itookapicture
+  - photo: P6287224
+    origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6287224.jpg
+    location: Monterey Coast
+    date: 2026-06-28 19:29
+    reddit:
+      - post: 1vur10i
+        sub: r/sunset
+      - post: 1vur1nj
+        sub: r/seaporn
   - photo: P6287168
     origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6287168.jpg
     location: Monterey Coast
@@ -1540,17 +1810,17 @@ contents:
         sub: r/PeacefulSolitude
       - post: 1y344u0
         sub: r/itookapicture
-  - photo: P6286798
-    origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286798.jpg
+  - photos: P6286798
     location: Monterey Coast
     date: 2026-06-28 17:34
-    reddit:
-      - post: 1uqfwf6
-        sub: r/wildlifephotography
-  - photo: P6286764
-    origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286764.jpg
-    location: Monterey Coast
-    date: 2026-06-28 17:33
+    stack:
+      - photo: P6286798
+        origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286798.jpg
+        reddit:
+          - post: 1uqfwf6
+            sub: r/wildlifephotography
+      - photo: P6286764
+        origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286764.jpg
   - photos: P6286745
     location: Monterey Coast
     date: 2026-06-28 17:32
@@ -1559,6 +1829,8 @@ contents:
         origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286745.jpg
       - photo: P6286682
         origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286682.jpg
+      - photo: P6286692
+        origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286692.jpg
   - photo: P6286524
     origin: ~/photos/26.06.28 Monterey Coast/selects/exports/P6286524.jpg
     location: Monterey Coast
@@ -1588,16 +1860,16 @@ contents:
     origin: ~/photos/26.06.28 Monterey Coast/selects/exports/DSCF4497.jpg
     location: Monterey Coast
     date: 2026-06-28 15:02
+  - photo: P6266282
+    origin: "~/photos/26.06.27 Clouds & Chefs/edited/P6266282-2.jpg"
+    location: San José
+    date: 2026-06-26 19:21
   - photo: P6266278
     origin: "~/photos/26.06.27 Clouds & Chefs/edits/P6266278.jpg"
     location: San José
     date: 2026-06-26 19:21
   - photo: P6266270
     origin: "~/photos/26.06.27 Clouds & Chefs/edited/P6266270-3.jpg"
-    location: San José
-    date: 2026-06-26 19:21
-  - photo: P6266282
-    origin: "~/photos/26.06.27 Clouds & Chefs/edited/P6266282-2.jpg"
     location: San José
     date: 2026-06-26 19:21
   - photo: P6266180
@@ -1653,6 +1925,9 @@ contents:
     origin: ~/photos/26.06.20 Rose Garden/edits/P6205262.jpg
     location: "Municipal Rose Garden, San José"
     date: 2026-06-20 18:47
+    reddit:
+      - post: 1updwmj
+        sub: r/MostBeautiful
   - photo: P6205138
     origin: ~/photos/26.06.20 Rose Garden/edits/P6205138-sooc.jpg
     location: "Municipal Rose Garden, San José"
@@ -1684,10 +1959,14 @@ contents:
     origin: ~/photos/26.06 dtSJ/edits/P6064507.jpg
     location: San José
     date: 2026-06-06 19:34
-  - photo: P6064485
-    origin: ~/photos/26.06 dtSJ/edits/P6064485.jpg
+  - photos: P6064486
     location: San José
     date: 2026-06-06 19:31
+    stack:
+      - photo: P6064486
+        origin: ~/photos/26.06 dtSJ/edits/P6064486.jpg
+      - photo: P6064485
+        origin: ~/photos/26.06 dtSJ/edits/P6064485.jpg
   - photos: P6064479
     location: San José
     date: 2026-06-06 19:30
@@ -1696,12 +1975,12 @@ contents:
         origin: ~/photos/26.06 dtSJ/edits/P6064479.jpg
       - photo: P6064428
         origin: ~/photos/26.06 dtSJ/edits/P6064428.jpg
-  - photo: P6064469
-    origin: ~/photos/26.06 dtSJ/edits/P6064469.jpg
-    location: San José
-    date: 2026-06-06 19:29
   - photo: P6064470
     origin: ~/photos/26.06 dtSJ/edits/P6064470.jpg
+    location: San José
+    date: 2026-06-06 19:29
+  - photo: P6064469
+    origin: ~/photos/26.06 dtSJ/edits/P6064469.jpg
     location: San José
     date: 2026-06-06 19:29
   - photo: P6064440
@@ -1788,17 +2067,17 @@ contents:
         sub: r/birding
       - post: 1tugupc
         sub: r/birdwatching
-  - photos: P5263833
+  - photos: P5263843
     location: Mendocino
     date: 2026-05-26 15:44
     stack:
+      - photo: P5263843
+        origin: ~/photos/26.05 Coastal North/edits/P5263843.jpg
       - photo: P5263833
         origin: ~/photos/crops/_edited/P5263833.jpg
         reddit:
           - post: 1w8pv3z
             sub: r/seaporn
-      - photo: P5263843
-        origin: ~/photos/26.05 Coastal North/edits/P5263843.jpg
   - photo: P5263801
     origin: ~/photos/26.05 Coastal North/edits/P5263801.jpg
     location: Mendocino
@@ -1831,6 +2110,14 @@ contents:
     location: Sonoma Coast
     date: 2026-05-26 10:24
     ig: DY6PHNelDfT
+  - photo: DSCF4256
+    origin: ~/photos/26.05 Coastal North/edits/DSCF4256.jpg
+    location: Point Reyes
+    date: 2026-05-25 19:22
+  - photo: P5253064
+    origin: ~/photos/26.05 Coastal North/edits/P5253064.jpg
+    location: Point Reyes
+    date: 2026-05-25 19:17
   - photo: P5253050
     origin: ~/photos/26.05 Coastal North/edits/P5253050.jpg
     location: Point Reyes
@@ -1846,15 +2133,11 @@ contents:
     reddit:
       - post: 1u56wyc
         sub: r/BirdPhotography
-  - photos: P5252934
+  - photo: P5252934
+    origin: ~/photos/26.05 Coastal North/edits/P5252934.jpg
     location: Point Reyes
     date: 2026-05-25 19:06
-    stack:
-      - photo: P5252934
-        origin: ~/photos/26.05 Coastal North/edits/P5252934.jpg
-        ig: DY5Ff3lmllG
-      - photo: P5253064
-        origin: ~/photos/26.05 Coastal North/edits/P5253064.jpg
+    ig: DY5Ff3lmllG
   - photo: P5252907
     origin: ~/photos/26.05 Coastal North/edits/P5252907.jpg
     location: Point Reyes
@@ -1878,10 +2161,16 @@ contents:
       - photo: DSCF4129
         origin: ~/photos/26.05 Coastal North/edits/DSCF4129.jpg
         ig: DY6OAlylI7b
+      - photo: P5252768
+        origin: ~/photos/26.05 Coastal North/edits/P5252768.jpg
   - photo: P5252638
     origin: ~/photos/26.05 Coastal North/edits/P5252638-2.jpg
     location: Point Reyes
     date: 2026-05-25 18:19
+  - photo: P5252424
+    origin: ~/photos/26.05 Coastal North/edits/P5252424.jpg
+    location: Point Reyes
+    date: 2026-05-25 18:08
   - photo: P5252406
     origin: ~/photos/26.05 Coastal North/edits/P5252406.jpg
     location: Point Reyes
@@ -1910,17 +2199,17 @@ contents:
         reddit:
           - post: 1utxcle
             sub: r/itookapicture
-  - photos: P5252237
+  - photos: P5252213
     location: Point Reyes
-    date: 2026-05-25 17:51
+    date: 2026-05-25 17:50
     stack:
-      - photo: P5252237
-        origin: ~/photos/26.05 Coastal North/edits/P5252237.jpg
       - photo: P5252213
         origin: ~/photos/26.05 Coastal North/edits/P5252213.jpg
         reddit:
           - post: 1uj2xxm
             sub: r/wildlifephotography
+      - photo: P5252237
+        origin: ~/photos/26.05 Coastal North/edits/P5252237.jpg
       - photo: P5252219
         origin: ~/photos/26.05 Coastal North/edits/P5252219.jpg
       - photo: P5252253
@@ -1988,7 +2277,7 @@ contents:
     location: Sonoma Coast
     date: 2026-05-25 00:00
   - photo: P5231225
-    origin: ~/photos/26.05.23 Yosemite/edits/P5231225.jpg
+    origin: ~/photos/26.05.23 Yosemite/edits/P5231225-a.jpg
     location: Yosemite
     date: 2026-05-23 18:57
     ig: DYv8ZM2FF0R
@@ -2047,14 +2336,14 @@ contents:
     reddit:
       - post: 1ve7g93
         sub: r/EarthPorn
-  - photo: P5231157
-    origin: ~/photos/26.05.23 Yosemite/edits/P5231157.jpg
-    location: Yosemite
-    date: 2026-05-23 18:22
-  - photo: P5231151
-    origin: ~/photos/26.05.23 Yosemite/edits/P5231151-2.jpg
+  - photos: P5231151
     location: Yosemite
     date: 2026-05-23 18:21
+    stack:
+      - photo: P5231151
+        origin: ~/photos/26.05.23 Yosemite/edits/P5231151-2.jpg
+      - photo: P5231157
+        origin: ~/photos/26.05.23 Yosemite/edits/P5231157.jpg
   - photo: DSCF3764
     origin: ~/photos/26.05.23 Yosemite/edits/DSCF3764.jpg
     location: Yosemite
@@ -2122,21 +2411,21 @@ contents:
     origin: ~/photos/26.05.23 Yosemite/selects/exports/P5231005.jpg
     location: Yosemite
     date: 2026-05-23 17:50
-  - photos: P5230972
+  - photo: P5230980
+    origin: ~/photos/26.05.23 Yosemite/edits/P5230980.jpg
+    location: Yosemite
+    date: 2026-05-23 17:49
+    reddit:
+      - post: 1y18d8l
+        sub: r/Sizz
+  - photo: P5230972
+    origin: ~/photos/26.05.23 Yosemite/edits/P5230972.jpg
     location: Yosemite
     date: 2026-05-23 17:38
-    stack:
-      - photo: P5230972
-        origin: ~/photos/26.05.23 Yosemite/edits/P5230972.jpg
-        ig: DY3K4YpmhQ8
-        reddit:
-          - post: 1u9ilq0
-            sub: r/minimalistphotography
-      - photo: P5230980
-        origin: ~/photos/26.05.23 Yosemite/edits/P5230980.jpg
-        reddit:
-          - post: 1y18d8l
-            sub: r/Sizz
+    ig: DY3K4YpmhQ8
+    reddit:
+      - post: 1u9ilq0
+        sub: r/minimalistphotography
   - photo: P5230949
     origin: ~/photos/26.05.23 Yosemite/selects/exports/P5230949.jpg
     location: Yosemite
@@ -2179,18 +2468,18 @@ contents:
     origin: ~/photos/26.05.17 Campbell/edits/P5170770-2.jpg
     location: Campbell
     date: 2026-05-17 16:49
-  - photos: P5170624
+  - photos: P5170581
     location: Santa Cruz
-    date: 2026-05-17 14:51
+    date: 2026-05-17 14:47
     stack:
-      - photo: P5170624
-        origin: ~/photos/26.05 Santa Cruz/edits/P5170624-2.jpg
+      - photo: P5170581
+        origin: ~/photos/26.05 Santa Cruz/edits/P5170581-2.jpg
         ig: DYgT_fjFE8W
         reddit:
           - post: 1vbjxim
             sub: r/wildlifephotography
-      - photo: P5170581
-        origin: ~/photos/26.05 Santa Cruz/edits/P5170581-2.jpg
+      - photo: P5170624
+        origin: ~/photos/26.05 Santa Cruz/edits/P5170624-2.jpg
         ig: DYgT_fjFE8W
         reddit:
           - post: 1vbjxim
@@ -2235,15 +2524,15 @@ contents:
     location: Shasta–Cascade
     date: 2026-05-10 13:09
     ig: DYbh-JZFc9X
-  - photo: P5109939
-    origin: ~/photos/26.05.10 Shasta/edited/P5109939.jpg
+  - photos: P5109939
     location: Shasta–Cascade
     date: 2026-05-10 11:48
-  - photo: P5109918
-    origin: ~/photos/26.05.10 Shasta/edited/P5109918.jpg
-    location: Shasta–Cascade
-    date: 2026-05-10 11:48
-    ig: DYN5fpWGoWY
+    stack:
+      - photo: P5109939
+        origin: ~/photos/26.05.10 Shasta/edited/P5109939.jpg
+      - photo: P5109918
+        origin: ~/photos/26.05.10 Shasta/edited/P5109918.jpg
+        ig: DYN5fpWGoWY
   - photo: P5109891
     origin: ~/photos/26.05.10 Shasta/edited/P5109891.jpg
     location: Shasta–Cascade
@@ -2276,13 +2565,13 @@ contents:
         origin: ~/photos/26.05.10 Shasta/edited/P5109526.jpg
       - photo: P5109521
         origin: ~/photos/26.05.10 Shasta/edited/P5109521.jpg
-  - photo: DSCF3492
-    origin: ~/photos/26.05.10 Shasta/edited/DSCF3492.jpg
+  - photo: DSCF3494
+    origin: ~/photos/26.05.10 Shasta/edited/DSCF3494.jpg
     location: Shasta–Cascade
     date: 2026-05-10 09:58
     ig: DYN5fpWGoWY
-  - photo: DSCF3494
-    origin: ~/photos/26.05.10 Shasta/edited/DSCF3494.jpg
+  - photo: DSCF3492
+    origin: ~/photos/26.05.10 Shasta/edited/DSCF3492.jpg
     location: Shasta–Cascade
     date: 2026-05-10 09:58
     ig: DYN5fpWGoWY
@@ -2309,10 +2598,13 @@ contents:
     location: Shasta–Cascade
     date: 2026-05-09 17:01
     ig: DYWAtigFL-y
-  - photos: P5098825
+  - photos: P5099064
     location: Shasta–Cascade
-    date: 2026-05-09 16:19
+    date: 2026-05-09 16:40
     stack:
+      - photo: P5099064
+        origin: ~/photos/26.05.09 Shasta/edited/P5099064.jpg
+        ig: DYWAtigFL-y
       - photo: P5098825
         origin: ~/photos/26.05.09 Shasta/edited/P5098825.jpg
         ig: DYN5fpWGoWY
@@ -2325,9 +2617,6 @@ contents:
             sub: r/itookapicture
       - photo: P5098785
         origin: ~/photos/26.05.09 Shasta/edited/P5098785.jpg
-        ig: DYWAtigFL-y
-      - photo: P5099064
-        origin: ~/photos/26.05.09 Shasta/edited/P5099064.jpg
         ig: DYWAtigFL-y
   - photo: DSCF3451
     origin: ~/photos/26.05.09 Shasta/edited/DSCF3451.jpg
@@ -2424,20 +2713,20 @@ contents:
     origin: ~/photos/26.05 Santa Cruz/edits/P5027665.jpg
     location: Santa Cruz
     date: 2026-05-02 15:28
-  - photo: P4267367
-    origin: ~/photos/26.05 Santa Cruz/edits/P4267367.jpg
-    location: Santa Cruz
-    date: 2026-05-01 00:00
-  - photo: P4267520
-    origin: ~/photos/26.05 Santa Cruz/edits/P4267520.jpg
+  - photo: P5170476
+    origin: ~/photos/26.05 Santa Cruz/edits/P5170476.jpg
     location: Santa Cruz
     date: 2026-05-01 00:00
   - photo: P5170441
     origin: ~/photos/26.05 Santa Cruz/edits/P5170441.jpg
     location: Santa Cruz
     date: 2026-05-01 00:00
-  - photo: P5170476
-    origin: ~/photos/26.05 Santa Cruz/edits/P5170476.jpg
+  - photo: P4267520
+    origin: ~/photos/26.05 Santa Cruz/edits/P4267520.jpg
+    location: Santa Cruz
+    date: 2026-05-01 00:00
+  - photo: P4267367
+    origin: ~/photos/26.05 Santa Cruz/edits/P4267367.jpg
     location: Santa Cruz
     date: 2026-05-01 00:00
   - photo: P4057087
@@ -2473,14 +2762,14 @@ contents:
         ig: DYztW41lO0t
       - photo: DSCF3180
         origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3180.jpg
-  - photo: DSCF3110
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3110.jpg
+  - photos: DSCF3110
     location: Highway 1
     date: 2026-03-14 16:42
-  - photo: DSCF3097
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3097.jpg
-    location: Highway 1
-    date: 2026-03-14 16:41
+    stack:
+      - photo: DSCF3110
+        origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3110.jpg
+      - photo: DSCF3097
+        origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3097.jpg
   - photo: P3146792
     origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146792-2.jpg
     location: Highway 1
@@ -2505,14 +2794,14 @@ contents:
     reddit:
       - post: 1v6nclq
         sub: r/walkingpics
-  - photo: P3146705
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146705.jpg
+  - photos: P3146705
     location: Highway 1
     date: 2026-03-14 14:57
-  - photo: P3146703
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146703.jpg
-    location: Highway 1
-    date: 2026-03-14 14:57
+    stack:
+      - photo: P3146705
+        origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146705.jpg
+      - photo: P3146703
+        origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146703.jpg
   - photos: DSCF3012
     location: Highway 1
     date: 2026-03-14 13:46
@@ -2541,8 +2830,8 @@ contents:
     origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF2910.jpg
     location: Highway 1
     date: 2026-03-14 12:49
-  - photo: DSCF3082
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3082-3.jpg
+  - photo: P3146743
+    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146743-2.jpg
     location: Highway 1
     date: 2026-03-14 00:00
   - photos: P3146567
@@ -2553,12 +2842,12 @@ contents:
         origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146567-2.jpg
       - photo: P3146580
         origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146580.jpg
-  - photo: DSCF2944
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF2944-2.jpg
+  - photo: DSCF3082
+    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF3082-3.jpg
     location: Highway 1
     date: 2026-03-14 00:00
-  - photo: P3146743
-    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/P3146743-2.jpg
+  - photo: DSCF2944
+    origin: ~/photos/26.03.14 Coastal Drive/selects/exports/DSCF2944-2.jpg
     location: Highway 1
     date: 2026-03-14 00:00
   - photo: DSCF2731
@@ -2589,24 +2878,24 @@ contents:
     origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2616.jpg
     location: Carmel
     date: 2026-01-31 15:54
-  - photo: DSCF2609
-    origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2609.jpg
-    location: Carmel
-    date: 2026-01-31 15:53
   - photo: DSCF2612
     origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2612.jpg
+    location: Carmel
+    date: 2026-01-31 15:53
+  - photo: DSCF2609
+    origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2609.jpg
     location: Carmel
     date: 2026-01-31 15:53
   - photo: DSCF2588
     origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2588.jpg
     location: Carmel
     date: 2026-01-31 15:36
-  - photo: DSCF2583
-    origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2583.jpg
-    location: Carmel
-    date: 2026-01-31 15:35
   - photo: DSCF2585
     origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2585.jpg
+    location: Carmel
+    date: 2026-01-31 15:35
+  - photo: DSCF2583
+    origin: ~/photos/26.01.31 Carmel/lightroom/exports/DSCF2583.jpg
     location: Carmel
     date: 2026-01-31 15:35
   - photo: DSCF2575
@@ -2621,17 +2910,17 @@ contents:
     origin: ~/photos/26.01.16 Yosemite/lightroom/badger-jpeg/P1186206.jpg
     location: Yosemite
     date: 2026-01-18 17:45
-  - photo: P1186201
-    origin: ~/photos/26.01.16 Yosemite/edits/P1186201-6.jpg
+  - photos: P1186201
     location: Yosemite
     date: 2026-01-18 16:16
-    reddit:
-      - post: 1y3znnm
-        sub: r/blackandwhite
-  - photo: P1186164
-    origin: ~/photos/26.01.16 Yosemite/lightroom/badger-jpeg/P1186164.jpg
-    location: Yosemite
-    date: 2026-01-18 16:15
+    stack:
+      - photo: P1186201
+        origin: ~/photos/26.01.16 Yosemite/edits/P1186201-6.jpg
+        reddit:
+          - post: 1y3znnm
+            sub: r/blackandwhite
+      - photo: P1186164
+        origin: ~/photos/26.01.16 Yosemite/lightroom/badger-jpeg/P1186164.jpg
   - photos: P1186151
     location: Yosemite
     date: 2026-01-18 16:13
@@ -2689,22 +2978,22 @@ contents:
     location: San Francisco
     date: 2026-01-11 12:18
   - photo: P1044674
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044674.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044674.jpg
     location: Austin
     date: 2026-01-04 15:11
   - photo: P1044618
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044618.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044618.jpg
     location: Austin
     date: 2026-01-04 14:32
     reddit:
       - post: 1vj6dcr
         sub: r/itookapicture
   - photo: P1044555
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044555.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044555.jpg
     location: Austin
     date: 2026-01-04 13:13
   - photo: P1044544
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044544.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044544.jpg
     location: Austin
     date: 2026-01-04 13:11
   - photo: P1044513
@@ -2712,32 +3001,32 @@ contents:
     location: Austin
     date: 2026-01-04 13:03
   - photo: P1044509
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044509.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044509.jpg
     location: Austin
     date: 2026-01-04 13:02
   - photo: P1044465
-    origin: ~/photos/26.01 Austin/lightroom/edits/P1044465.jpg
+    origin: ~/photos/26.01 Austin/edits/P1044465.jpg
     location: Austin
     date: 2026-01-04 12:58
   - photo: P1044421
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1044421.JPG
+    origin: ~/photos/26.01 Austin/edits/P1044421.jpg
     location: Austin
     date: 2026-01-04 12:46
   - photo: P1044214
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1044214.JPG
+    origin: ~/photos/26.01 Austin/edits/P1044214.jpg
     location: Austin
     date: 2026-01-04 11:51
   - photo: P1034128
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1034128.JPG
+    origin: ~/photos/26.01 Austin/edits/P1034128.jpg
     location: Austin
     date: 2026-01-03 16:22
   - photo: P1034082
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1034082.JPG
+    origin: ~/photos/26.01 Austin/edits/P1034082.jpg
     location: Austin
     date: 2026-01-03 15:38
     ig: DTM3B7rlJSs
   - photo: P1033999
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1033999.JPG
+    origin: ~/photos/26.01 Austin/edits/P1033999.jpg
     location: Austin
     date: 2026-01-03 15:25
   - photo: DSCF2410
@@ -2745,11 +3034,11 @@ contents:
     location: Austin
     date: 2026-01-03 13:06
   - photo: DSCF2376
-    origin: ~/photos/26.01 Austin/bak/jpeg/DSCF2376.jpg
+    origin: ~/photos/26.01 Austin/edits/DSCF2376.jpg
     location: Austin
     date: 2026-01-03 11:55
   - photo: P1023642
-    origin: ~/photos/26.01 Austin/bak/jpeg/P1023642.JPG
+    origin: ~/photos/26.01 Austin/edits/P1023642.jpg
     location: Austin
     date: 2026-01-02 13:58
   - photo: P1023333
@@ -2757,7 +3046,7 @@ contents:
     location: Austin
     date: 2026-01-02 10:20
   - photo: DSCF2311
-    origin: ~/photos/26.01 Austin/bak/jpeg/DSCF2311.jpg
+    origin: ~/photos/26.01 Austin/edits/DSCF2311.jpg
     location: Austin
     date: 2026-01-01 19:08
     ig: DTM3B7rlJSs
@@ -2769,10 +3058,9 @@ contents:
     origin: ~/photos/26.01 Austin/edits/DSCF2286-2-2.jpg
     location: Austin
     date: 2026-01-01 18:34
-  - photo: DSCF2344
-    origin: ~/photos/26.01 Austin/bak/jpeg/DSCF2344.JPG
-    location: Austin
-    date: 2026-01-01 00:00
+    reddit:
+      - post: 1v9ioag
+        sub: r/neoncities
   - photo: P1034144
     origin: ~/photos/26.01 Austin/edits/P1034144.jpg
     location: Austin
@@ -2783,6 +3071,10 @@ contents:
         sub: r/TheNightFeeling
       - post: 1u74if6
         sub: r/CityPorn
+  - photo: DSCF2344
+    origin: ~/photos/26.01 Austin/edits/DSCF2344.jpg
+    location: Austin
+    date: 2026-01-01 00:00
   - photo: PC221220
     origin: ~/photos/25.12 Hawaii - Oahu/edited/PC221220.jpg
     location: Oʻahu

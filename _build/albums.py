@@ -124,7 +124,7 @@ def load():
         a["mosaic"], a["covers"] = mosaic(a, raw_covers)
         a["feed_mosaic"], a["feed_covers"] = mosaic(a, raw_covers[:3])
         out.append(a)
-    out.sort(key=lambda a: (not a["slug"].startswith("2600-"), a["until"]), reverse=True)
+    out.sort(key=lambda a: (not (a["slug"].startswith("2600-") or (a["until"] - a["date"]).days > 45), a["until"], a["date"]), reverse=True)
     return out
 
 
@@ -158,6 +158,7 @@ def wall_cards(albums, n_photos, wall_thumbs):
 
 
 INDEX_CSS = """
+body.is-albums .wrap{max-width:1380px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-auto-flow:dense;gap:36px 24px;margin-top:40px}
 .al{display:flex;flex-direction:column;color:inherit;text-decoration:none}
 .al.wide{grid-column:span 2;container-type:inline-size}
@@ -202,7 +203,7 @@ THEME_SCRIPT = ('<script>(()=>{const K="sadh-photos-theme",de=document.documentE
 def index_page(tmpl, listed):
     """/albums/ in the album pages' own look: their head and styles, a grid of albums."""
     head = tmpl[:tmpl.find('<div class="wrap')].replace("{{TITLE_TEXT}} · sadh.studio", "Albums · sadh.studio")
-    head = head.replace("</style>", INDEX_CSS + "</style>", 1).replace("<body>", '<body class="is-one">', 1)
+    head = head.replace("</style>", INDEX_CSS + "</style>", 1).replace("<body>", '<body class="is-one is-albums">', 1)
     cards = []
     for a in listed:
         limit = 7 if a.get("wide") else 3

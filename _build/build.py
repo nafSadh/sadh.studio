@@ -11,7 +11,7 @@ up to 3200px, capture date in EXIF); the build makes the 760px thumbnails.
 """
 import re, os, json, base64, html as _html, urllib.parse, io
 from PIL import Image, ImageOps
-from datetime import datetime
+from datetime import datetime, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))        # _build/
 REPO = os.path.dirname(HERE)
@@ -277,13 +277,16 @@ def _darkroom_for(idx, kicker, order=None, feed=False, after=""):
     PORT = [i for i in order if i in idx and photos[i]["ar"] < 1.0]
     CARDS[:] = []
     if feed:      # an album card sits among the portraits at the album's place in time (only for dated albums represented in the feed)
-        feed_pids = {p["id"] for p in photos}
+        idx_by_id = {p["id"]: i for i, p in enumerate(photos)}
         for a in ALBUMS:
             if a.get("hidden") or (a["until"] - a["date"]).days > 45: continue
-            if not any(f in feed_pids for p in (a.get("posts") or []) for f in (p.get("frames") or [])): continue
-            CARDS.append(((lambda a: lambda st: albums.card(a, " tile", st))(a), a["until"].replace(hour=23, minute=59)))
+            a_fids = {str(f) for p in (a.get("posts") or []) for f in (p.get("frames") or [])}
+            a_dts = [photos[GROUP_OF.get(idx_by_id[f], idx_by_id[f])]["dt"] for f in a_fids if f in idx_by_id and photos[GROUP_OF.get(idx_by_id[f], idx_by_id[f])].get("dt")]
+            if not a_dts: continue
+            card_dt = max(a_dts) + timedelta(seconds=1)
+            CARDS.append(((lambda a: lambda st: albums.card(a, " tile", st))(a), card_dt))
             k = CARD0 + len(CARDS) - 1
-            PORT.insert(next((n for n, i in enumerate(PORT) if _dti(i) < CARDS[-1][1]), len(PORT)), k)
+            PORT.insert(next((n for n, i in enumerate(PORT) if _dti(i) < card_dt), len(PORT)), k)
     rows = alt_rows(DR_AREA, 1276, 22)
     # both pages end with two cards inside the last row: the wall -> gallery, all albums;
     # the feed -> the wall, all albums

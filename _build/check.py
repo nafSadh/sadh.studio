@@ -102,6 +102,36 @@ def run():
         except Exception: pass
     for fn in sorted(os.listdir(PDIR)):
         if fn.lower().endswith(".jpg") and fn[:-4] not in allp: W.append(f"photos/{fn} isn't listed anywhere")
+    # guard 1: user Lightroom edits/ always outrank .agy/ masters
+    p_root = Path.home() / "photos"
+    if p_root.is_dir():
+        edit_idx = {ep.stem: f"~/photos/{ep.parent.parent.name}/edits/{ep.name}"
+                    for ep in p_root.glob("*/edits/*.jpg")}
+        for pid, p in allp.items():
+            orig = str(p.get("origin") or "")
+            if "/.agy/" in orig and pid in edit_idx:
+                W.append(f"{pid}: origin uses .agy/ ({orig}) while user edit {edit_idx[pid]} exists")
+    # guard 2: generated albums must not silently drop settled img/*.jpg frames
+    adir = REPO / "albums"
+    if adir.is_dir():
+        import yaml
+        legacy_unlisted = {
+            ("2609-tahoe", "P9043151"), ("2609-tahoe", "P9063570"),
+            ("2612-new-york", "DSCF9788"), ("2612-new-york", "DSCF9797"),
+            ("2612-new-york", "DSCF9936"), ("2612-new-york", "DSCF9952"),
+            ("2612-new-york", "DSDF0217"), ("2612-new-york", "DSDF0243"),
+            ("2612-new-york", "DSDF0436"), ("2612-new-york", "DSDF0612"),
+            ("2612-new-york", "PB307699"), ("2612-new-york", "PB307765"),
+        }
+        for slug in sorted(os.listdir(adir)):
+            yp, ip = adir / slug / "album.yaml", adir / slug / "img"
+            if not yp.is_file() or not ip.is_dir() or (adir / slug / "index.html").is_file(): continue
+            a = yaml.safe_load(open(yp, encoding="utf-8")) or {}
+            listed = {str(f) for post in (a.get("posts") or []) for f in (post.get("frames") or [])}
+            dropped = sorted(fn[:-4] for fn in os.listdir(ip)
+                             if fn.lower().endswith(".jpg") and fn[:-4] not in listed and (slug, fn[:-4]) not in legacy_unlisted)
+            if dropped:
+                W.append(f"albums/{slug}/album.yaml drops {len(dropped)} settled img/ frame(s): " + ", ".join(dropped[:10]))
     if soft: W.append(f"small exports, the lightbox will look soft ({len(soft)}): " + ", ".join(soft))
     return W
 

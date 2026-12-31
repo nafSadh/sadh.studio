@@ -1,20 +1,26 @@
+# album: one section per post, frames in order. Edit freely; albums_port.py keeps this file
+# unless run with --force. hidden: true builds the page but keeps it off /albums/ and the feed.
 name: Boston
-sub: Museums, The T & Beacon Hill
+sub: Charles, museums & low winter sun
 when: 2026 November
 date: '2026-11-27'
 until: '2026-11-29'
 source: 26.11 Boston
 hidden: false
 posts:
-- id: morning
-  title: Charles River & Science
-  nav: Morning
+- id: charles
+  title: The Charles & Museum of Science
+  nav: The Charles
   frames:
   - PB277486
-  - DSCF8010
-  - DSCF8018
   - DSCF8020
   - DSCF8023
+  - DSCF8077
+  - DSCF8085
+  - DSCF8104
+  - PB277496
+  - DSCF8010
+  - DSCF8018
   - DSCF8030
   - DSCF8034
   - DSCF8038
@@ -23,77 +29,191 @@ posts:
   - DSCF8057
   - DSCF8064
   - DSCF8067
-  - DSCF8077
   - DSCF8079
   - DSCF8080
-  - DSCF8085
   - DSCF8096
-  - DSCF8104
-  - PB277496
   - DSCF8109
-  - PB277508
   - DSCF8112
   - PB277513
   - PB277523
-- id: mfa
-  title: Museum of Fine Arts
-  nav: MFA
+- id: mfa-ancient
+  title: MFA · Ancient Worlds & Americas
+  nav: MFA · Ancient
   frames:
+  - DSCF8155
+  - DSCF8176
+  - DSCF8186
+  - DSCF8281
   - DSCF8123
   - DSCF8128
   - DSCF8132
-  - DSCF8155
   - DSCF8157
   - DSCF8158
   - DSCF8166
   - DSCF8174
-  - DSCF8176
-  - DSCF8186
   - DSCF8198
   - DSCF8203
   - DSCF8207
   - DSCF8223
-  - PXL_20261128_004322754
   - DSCF8274
-  - DSCF8281
   - DSCF8291
   - DSCF8300
+- id: mfa-masters
+  title: MFA · Crimson Rooms & Marble
+  nav: MFA · Masters
+  frames:
   - DSCF8360
+  - DSCF8424
+  - DSCF8452
+  - DSCF8469
   - DSCF8373
   - DSCF8393
   - DSCF8407
   - DSCF8413
   - DSCF8422
-  - DSCF8424
   - DSCF8427
   - DSCF8439
-  - DSCF8452
-  - DSCF8469
   - DSCF8472
   - DSCF8475
   - DSCF8483
   - DSCF8489
   - DSCF8492
   - DSCF8497
-- id: downtown
-  title: Back Bay, Copley & Downtown
-  nav: Downtown
+  - PXL_20261128_004322754
+- id: subway
+  title: Underground on the T
+  nav: Underground
   frames:
+  - DSCF8524
+  - DSCF8530
+  - DSCF8533
+  - DSCF8551
+  - DSCF8559
+  - DSCF8575
+  - DSCF8501
   - DSCF8502
+  - DSCF8510
+  - DSCF8517
   - DSCF8544
+  - DSCF8545
+  - DSCF8552
+  - DSCF8569
   - DSCF8579
+- id: harvard-yard
+  title: Harvard Yard & Memorial Hall
+  nav: Harvard Yard
+  frames:
+  - DSCF8607
+  - DSCF8644
+  - DSCF8662
+  - DSCF8778
+  - DSCF8806
   - DSCF8586
-  - DSCF9245
+  - DSCF8593
+  - DSCF8610
+  - DSCF8621
+  - DSCF8646
+  - DSCF8786
+  - DSCF8798
+- id: natural-history
+  title: Museum of Natural History
+  nav: Natural History
+  frames:
+  - DSCF8719
+  - DSCF8720
+  - DSCF8737
+  - DSCF8746
+  - DSCF8769
+  - DSCF8677
+  - DSCF8680
+  - DSCF8686
+  - DSCF8705
+  - DSCF8715
+  - DSCF8721
+  - DSCF8732
+  - DSCF8736
+  - DSCF8749
+  - DSCF8766
+  - DSCF8768
+- id: art-museums
+  title: Harvard Art Museums
+  nav: Art Museums
+  frames:
+  - DSCF8844
+  - DSCF8940
+  - DSCF8947
+  - DSCF8999
+  - DSCF9003
+  - DSCF9005
+  - DSCF9009
+  - DSCF9012
+  - DSCF9021
+  - DSCF9053
+  - DSCF9060
+  - DSCF9065
+  - DSCF9075
+  - DSCF8845
+  - DSCF8862
+  - DSCF8864
+  - DSCF8869
+  - DSCF8871
+  - DSCF8887
+  - DSCF8899
+  - DSCF8931
+  - DSCF8943
+  - DSCF8951
+  - DSCF8962
+  - DSCF8969
+  - DSCF8971
+  - DSCF8977
+  - DSCF8983
+  - DSCF8987
+  - DSCF8991
+  - DSCF9001
+  - DSCF9030
+  - DSCF9037
+  - DSCF9057
+  - DSCF9058
+  - DSCF9070
+- id: harvard-night
+  title: Widener & Harvard Square Night
+  nav: Harvard Night
+  frames:
+  - DSCF9079
+  - DSCF9106
+  - DSCF9109
+  - DSCF9084
+  - DSCF9098
+  - DSCF9110
+- id: sowa-night
+  title: SoWa Lanterns & Harbor Night
+  nav: Harbor Night
+  frames:
+  - DSCF9121
+  - DSCF9126
+  - DSCF9131
+  - DSCF9162
+  - DSCF9179
+  - DSCF9151
+  - DSCF9204
+  - DSCF9221
+  - DSCF9236
+- id: faneuil
+  title: Waterfront & Faneuil Markets
+  nav: Faneuil
+  frames:
   - DSCF9254
   - DSCF9267
   - DSCF9276
   - DSCF9282
   - DSCF9297
-  - DSCF9300
-  - DSCF9308
-  - DSCF9317
-  - DSCF9322
   - DSCF9337
+  - DSCF9417
+  - DSCF9418
+  - DSCF9245
+  - DSCF9289
+  - DSCF9308
+  - DSCF9322
   - DSCF9345
   - DSCF9359
   - DSCF9370
@@ -103,166 +223,74 @@ posts:
   - DSCF9398
   - DSCF9401
   - DSCF9411
-  - DSCF9418
 - id: beacon-hill
-  title: Beacon Hill & Autumn Alleys
+  title: Beacon Hill
   nav: Beacon Hill
   frames:
-  - DSCF9109
-  - DSCF9126
-  - DSCF9179
-  - DSCF9204
-  - DSCF9432
-  - DSCF9441
-  - DSCF9451
   - DSCF9456
+  - DSCF9458
   - DSCF9460
-  - DSCF9464
   - DSCF9469
   - DSCF9474
-  - DSCF9482
   - DSCF9483
-  - DSCF9487
-  - DSCF9489
   - DSCF9494
   - DSCF9500
   - DSCF9513
   - DSCF9518
-  - DSCF9525
   - DSCF9534
   - DSCF9536
+  - DSCF9432
+  - DSCF9441
+  - DSCF9444
+  - DSCF9451
+  - DSCF9464
+  - DSCF9482
+  - DSCF9487
+  - DSCF9489
+  - DSCF9525
+- id: common-downtown
+  title: State House, Common & Downtown
+  nav: Downtown
+  frames:
   - DSCF9542
-  - DSCF9549
-  - DSCF9551
-  - DSCF9554
   - DSCF9568
-  - DSCF9583
-  - DSCF9591
   - DSCF9600
   - DSCF9627
   - DSCF9633
-  - DSCF9649
-  - DSCF9663
   - DSCF9671
   - DSCF9675
+  - DSCF9697
+  - DSCF9744
+  - DSCF9551
+  - DSCF9554
+  - DSCF9583
+  - DSCF9591
+  - DSCF9649
+  - DSCF9663
   - DSCF9689
   - DSCF9693
-  - DSCF9697
   - DSCF9701
   - DSCF9715
+  - DSCF9719
+  - DSCF9726
   - DSCF9737
   - DSCF9738
   - DSCF9741
-  - DSCF9744
   - DSCF9757
   - DSCF9761
-- id: subway
-  title: The T & Transit
-  nav: The T
-  frames:
-  - DSCF8501
-  - DSCF8510
-  - DSCF8517
-  - DSCF8524
-  - DSCF8530
-  - DSCF8533
-  - DSCF8545
-  - DSCF8551
-  - DSCF8552
-  - DSCF8554
-  - DSCF8559
-  - DSCF8569
-  - DSCF8575
-- id: harvard-art-museums
-  title: Harvard Art Museums
-  nav: Museums
-  frames:
-  - DSCF8844
-  - DSCF8845
-  - DSCF8862
-  - DSCF8864
-  - DSCF8869
-  - DSCF8871
-  - DSCF8887
-  - DSCF8899
-  - DSCF8931
-  - DSCF8940
-  - DSCF8943
-  - DSCF8947
-  - DSCF8951
-  - DSCF8962
-  - DSCF8969
-  - DSCF8971
-  - DSCF8977
-  - DSCF8983
-  - DSCF8987
-  - DSCF8991
-  - DSCF8999
-  - DSCF9001
-  - DSCF9003
-  - DSCF9005
-  - DSCF9009
-  - DSCF9012
-  - DSCF9021
-  - DSCF9030
-  - DSCF9037
-  - DSCF9053
-  - DSCF9057
-  - DSCF9058
-  - DSCF9060
-  - DSCF9065
-  - DSCF9070
-  - DSCF9075
-- id: harvard-yard
-  title: Harvard Yard & Cambridge
-  nav: Cambridge
-  frames:
-  - DSCF8593
-  - DSCF8607
-  - DSCF8610
-  - DSCF8621
-  - DSCF8644
-  - DSCF8646
-  - DSCF8662
-  - DSCF8677
-  - DSCF8680
-  - DSCF8686
-  - DSCF8705
-  - DSCF8715
-  - DSCF8719
-  - DSCF8720
-  - DSCF8721
-  - DSCF8732
-  - DSCF8736
-  - DSCF8737
-  - DSCF8746
-  - DSCF8749
-  - DSCF8766
-  - DSCF8768
-  - DSCF8769
-  - DSCF8778
-  - DSCF8786
-  - DSCF8798
-  - DSCF8806
-  - DSCF9289
-  - DSCF9417
-  - DSCF9444
-  - DSCF9458
-  - DSCF9719
-  - DSCF9726
 - id: charlestown
-  title: Charlestown & Navy Yard
+  title: Long Wharf to Bunker Hill
   nav: Charlestown
   frames:
+  - PB297609
+  - PB297614
+  - PB297630
   - PB297591
   - PB297595
   - PB297600
   - PB297601
   - PB297604
   - PB297605
-  - PB297609
-  - PB297614
-  - PB297630
   - PB297643
   - PB297647
   - PB297648
@@ -273,25 +301,19 @@ posts:
   - PB297670
   - PB297684
   - PB297687
-- id: after-dark
-  title: Blue Hour & After Dark
-  nav: After dark
+- id: silver-and-stone
+  title: Silver & stone
+  nav: Silver & stone
   frames:
-  - DSCF9079
-  - DSCF9084
-  - DSCF9098
-  - DSCF9106
-  - DSCF9110
-  - DSCF9121
-  - DSCF9131
-  - DSCF9151
-  - DSCF9162
-  - DSCF9221
-  - DSCF9236
+  - DSCF8554
+  - DSCF9300
+  - PB277508
+  - DSCF9317
+  - DSCF9549
 cover:
-- DSCF9464
-- DSCF8545
+- DSCF8155
 - DSCF9079
-- DSCF8030
-- DSCF8413
-- DSCF9109
+- PB297654
+- DSCF8545
+- DSCF9432
+- PB297614
