@@ -8,101 +8,22 @@ until: '2026-12-29'
 source: 26.12 Chicago
 hidden: false
 posts:
-- id: approach
-  title: Across the Continent & Lakefront Approach
-  nav: Approach
+- id: aerials
+  title: Aerials & airfield
+  nav: Aerials
   frames:
-  - DSDF2103
-  - PC258632
-  - PC258674
-  - PC258753
   - DSDF2135
   - PXL_20261225_185244332
   - PC258698
   - PC258708
-- id: cultural-center
-  title: Chicago Cultural Center
-  nav: Cultural Center
+  - DSDF2103
+  - PC258632
+  - PC258674
+  - PC258753
+- id: architecture
+  title: Architecture, towers & steel
+  nav: Architecture
   frames:
-  - PC267808
-  - PC267875
-  - PC267896
-  - PC267935
-  - PC267984
-  - PC267777
-  - PC268004
-- id: millennium-park
-  title: Millennium Park & Cloud Gate
-  nav: Millennium Park
-  frames:
-  - PC268067
-  - PC268096
-  - PC268110
-  - PC268136
-  - PC268188
-  - PC268210
-- id: art-institute
-  title: Art Institute of Chicago
-  nav: Art Institute
-  frames:
-  - PC268318
-  - PC268347
-  - PC268380
-  - PC268408
-  - PC268411
-  - PC268454
-  - PC268420
-  - PC268445
-  - PC268449
-  - PC268459
-- id: lakefront
-  title: Harbor Reflections & Lakefront
-  nav: Lakefront
-  frames:
-  - DSDF2376
-  - DSDF2423
-  - DSDF2491
-  - PC278522
-  - PC278529
-  - PC278914
-  - DSDF2375
-  - DSDF2411
-  - DSDF2422
-  - DSDF2436
-  - PC278767
-  - PC278819
-- id: navy-pier
-  title: Navy Pier · Sunbeams & Rigging
-  nav: Navy Pier
-  frames:
-  - DSDF2505
-  - DSDF2515
-  - DSDF2573
-  - DSDF2575
-  - DSDF2602
-  - DSDF2623
-  - DSDF2566
-  - DSDF2593
-- id: chicago-river
-  title: Along the Chicago River
-  nav: Chicago River
-  frames:
-  - PC289109
-  - PC289172
-  - PC289208
-  - PC289527
-  - PC289529
-  - PC289768
-  - PC289264
-  - PC289431
-  - PC289500
-  - PC289575
-  - PC289627
-- id: dusk-and-night
-  title: Loop Canyons, Crowns & Night
-  nav: Dusk & Night
-  frames:
-  - DSDF2735
   - PC278482
   - PC278668
   - PC278696
@@ -110,46 +31,109 @@ posts:
   - PC279041
   - PC279047
   - DSDF2183
-  - DSDF2332
-  - PC278500
-  - PC278514
-  - PC278737
-  - PC278766
-  - PC278831
-  - DSDF2166
-- id: st-michaels
-  title: Lincoln Park & St. Michael's
-  nav: St. Michael's
-  frames:
-  - DSDF2746
-  - DSDF2796
-  - DSDF2827
+  - PC289431
+  - PC289575
+  - PC289627
+  - DSDF2735
   - DSDF2803
   - DSDF2816
   - DSDF2818
-- id: old-town
-  title: Old Town Lanes & Cobbler Square
-  nav: Old Town
+  - DSDF2911
+  - DSDF2919
+  - DSDF2933
+  - DSDF2934
+  - DSDF2944
+  - DSDF2602
+  - PC278500
+  - PC278514
+  - PC278831
+  - PC289109
+  - PC289172
+  - PC289208
+  - PC289527
+  - PC289529
+  - PC289768
+  - DSDF2827
+  - DSDF2866
+  - DSDF2874
+  - DSDF2945
+- id: long-exposure
+  title: Long exposures & experiments
+  nav: Long exposure
   frames:
+  - PC267896
+  - PC268188
+  - PC268210
+  - PC268380
+  - PC268454
+  - PC278737
+  - PC278766
+  - DSDF2166
+  - PC268004
+  - PC268067
+  - PC268096
+  - PC268110
+  - PC268136
+  - PC268420
+  - PC268445
+  - PC268459
+- id: museums
+  title: Museum visits
+  nav: Museums
+  frames:
+  - PC267808
+  - PC267875
+  - PC267935
+  - PC267984
+  - PC268318
+  - PC268347
+  - PC268408
+  - PC268411
+  - PC267777
+  - PC268449
+- id: street
+  title: Street photography & walks
+  nav: Street
+  frames:
+  - DSDF2375
+  - DSDF2505
+  - DSDF2515
+  - DSDF2623
+  - DSDF2746
+  - DSDF2796
+  - DSDF2854
+  - DSDF2857
+  - DSDF2887
+  - PC278522
   - DSDF2847
   - DSDF2898
   - DSDF2909
-  - DSDF2911
-  - DSDF2919
   - DSDF2924
-  - DSDF2933
-  - DSDF2934
   - DSDF2940
-  - DSDF2944
-  - DSDF2854
-  - DSDF2857
-  - DSDF2866
-  - DSDF2874
-  - DSDF2887
-  - DSDF2945
-- id: silver-and-steel
-  title: Silver & Steel
-  nav: Silver & steel
+- id: reflections
+  title: Reflections, calm water & glass
+  nav: Reflections
+  frames:
+  - DSDF2376
+  - DSDF2423
+  - DSDF2491
+  - DSDF2566
+  - DSDF2593
+  - PC278529
+  - PC278914
+  - PC289264
+  - PC289500
+  - DSDF2332
+  - DSDF2411
+  - DSDF2422
+  - DSDF2436
+  - DSDF2573
+  - DSDF2575
+  - PC278767
+  - PC278819
+- id: greyscale
+  title: Greyscale
+  nav: Greyscale
   frames:
   - PC268182
   - PC268226
