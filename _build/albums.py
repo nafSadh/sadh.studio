@@ -4,7 +4,8 @@ An album folder with its own index.html (hand-built, like 2610-new-york) is serv
 album.yaml only feeds the index and the feed card.
 
 Images load from albums/<slug>/img/ unless albums/IMG_BASE holds a URL (e.g.
-https://img.sadh.studio/albums/): then pages load <URL><slug>/<id>.jpg and img/ is not deployed.
+https://img.sadh.studio/albums/): then pages load <URL><slug>/<id>.jpg, covers load from
+https://img.sadh.studio/covers/<slug>/<id>.jpg, and img/ + covers/ are not deployed to Pages.
 """
 import os, re, json, hashlib, shutil, html as _html
 from datetime import datetime, timedelta
@@ -22,6 +23,11 @@ def img_base():
     return (v.rstrip("/") + "/") if v else ""
 
 
+def covers_base():
+    b = img_base()
+    return re.sub(r"/albums/$", "/covers/", b) if b else ""
+
+
 def _hash(p):
     h = hashlib.md5()
     with open(p, "rb") as f:
@@ -34,6 +40,9 @@ COVER_EDGE, COVER_Q = 640, 76
 
 def _covers(a):
     d = os.path.join(ADIR, a["slug"]); posts = a.get("posts") or []
+    cbase = covers_base()
+    mf = os.path.join(d, "meta.json")
+    meta = json.load(open(mf, encoding="utf-8")) if os.path.isfile(mf) else {}
     ids = [str(x) for x in (a.get("cover") or [])]
     if not ids:
         ids = [p["frames"][0] for p in posts if p.get("frames")][:3]
@@ -41,7 +50,7 @@ def _covers(a):
             for f in p.get("frames") or []:
                 if len(ids) < 3 and f not in ids: ids.append(f)
     limit = 7 if len(ids) >= 5 else 3
-    ids = ids[:limit]
+    ids = [str(fid) for fid in ids[:limit]]
     out, cdir, idir = [], os.path.join(d, "covers"), os.path.join(d, "img")
     keep = {f"{fid}.jpg" for fid in ids}
     ifiles = sorted(os.listdir(idir)) if os.path.isdir(idir) else []
@@ -53,7 +62,10 @@ def _covers(a):
             os.makedirs(cdir, exist_ok=True)
             im = Image.open(src).convert("RGB"); im.thumbnail((COVER_EDGE, COVER_EDGE), Image.LANCZOS)
             im.save(dst, "JPEG", quality=COVER_Q, optimize=True, progressive=True)
-        if os.path.exists(dst): out.append(f"/albums/{a['slug']}/covers/{fid}.jpg")
+        if cbase and (os.path.exists(dst) or fid in meta):
+            out.append(f"{cbase}{a['slug']}/{fid}.jpg")
+        elif os.path.exists(dst):
+            out.append(f"/albums/{a['slug']}/covers/{fid}.jpg")
     if os.path.isdir(cdir):
         for f in os.listdir(cdir):
             if f.endswith(".jpg") and f not in keep:
@@ -62,39 +74,46 @@ def _covers(a):
     return out
 
 
-# cover mosaics: single cards are a 4:3 box split into up to 3 tiles; double-wide (.al.wide, 5-7 covers)
-# cards span 2 columns at the exact height of neighboring 4:3 cards (~2.75:1 box). Pick the split and
-# cover order that crops the cover photos least, keeping cover 1 in the lead tile unless moving it saves
-# a clear amount of crop. Each entry: class -> [(tile aspect w/h, share of the box), ...].
 MOSAICS = {
-    7: {"m-7a": [(0.655, .238)] + [(1.40, .127)] * 6,                                              # 1 portrait hero + 3x2 landscapes
-        "m-7b": [(0.54, .195), (1.14, .104), (1.14, .104), (0.54, .195), (1.14, .104), (1.14, .104), (0.54, .195)],  # 3 portraits + 2x2
-        "m-7c": [(0.90, .328)] + [(1.23, .112)] * 6,                                               # 1 landscape/sq hero + 3x2
-        "m-7d": [(0.66, .239), (1.91, .174), (0.96, .087), (0.96, .087), (0.96, .087), (0.96, .087), (0.66, .239)]}, # 2 portrait bookends + 1 wide + 4 cells
-    6: {"m-6a": [(0.65, .236), (1.45, .132), (1.45, .132), (1.45, .132), (1.45, .132), (0.65, .236)],  # 2 portrait bookends + 2x2 4:3s
-        "m-6b": [(0.66, .239), (2.79, .254), (1.39, .127), (1.39, .127), (1.39, .127), (1.39, .127)],  # 1 portrait + 1 wide pano + 4 4:3s
-        "m-6c": [(1.83, 1/6)] * 6,                                                                     # 3x2 landscapes
-        "m-6d": [(0.523, .19), (0.495, .18), (1.43, .13), (1.43, .13), (0.495, .18), (0.523, .19)]},   # 4 full-height portraits + center 2-stack
-    5: {"m-5a": [(0.84, .304), (1.91, .174), (1.91, .174), (1.91, .174), (1.91, .174)],            # 1 hero left + 2x2 landscapes
-        "m-5b": [(0.635, .231), (0.635, .231), (1.69, .154), (1.69, .154), (0.635, .231)]},        # 3 portraits + stacked pair
-    3: {"": [(8/9, .5), (8/9, .25), (8/9, .25)],          # big tile left, two stacked right
-        "m-half": [(2/3, .5), (4/3, .25), (4/3, .25)],     # tall half left, two wide right
+    7: {"m-7a": [(0.655, .238)] + [(1.40, .127)] * 6,
+        "m-7b": [(0.54, .195), (1.14, .104), (1.14, .104), (0.54, .195), (1.14, .104), (1.14, .104), (0.54, .195)],
+        "m-7c": [(0.90, .328)] + [(1.23, .112)] * 6,
+        "m-7d": [(0.66, .239), (1.91, .174), (0.96, .087), (0.96, .087), (0.96, .087), (0.96, .087), (0.66, .239)]},
+    6: {"m-6a": [(0.65, .236), (1.45, .132), (1.45, .132), (1.45, .132), (1.45, .132), (0.65, .236)],
+        "m-6b": [(0.66, .239), (2.79, .254), (1.39, .127), (1.39, .127), (1.39, .127), (1.39, .127)],
+        "m-6c": [(1.83, 1/6)] * 6,
+        "m-6d": [(0.523, .19), (0.495, .18), (1.43, .13), (1.43, .13), (0.495, .18), (0.523, .19)]},
+    5: {"m-5a": [(0.84, .304), (1.91, .174), (1.91, .174), (1.91, .174), (1.91, .174)],
+        "m-5b": [(0.635, .231), (0.635, .231), (1.69, .154), (1.69, .154), (0.635, .231)]},
+    3: {"": [(8/9, .5), (8/9, .25), (8/9, .25)],
+        "m-half": [(2/3, .5), (4/3, .25), (4/3, .25)],
         "m-tall2": [(.8, .6), (16/15, .2), (16/15, .2)],
-        "m-wide": [(8/3, .5), (4/3, .25), (4/3, .25)],     # wide band on top, two below
+        "m-wide": [(8/3, .5), (4/3, .25), (4/3, .25)],
         "m-wide2": [(20/9, .6), (5/3, .2), (5/3, .2)]},
     2: {"m-2c": [(2/3, .5), (2/3, .5)], "m-2r": [(8/3, .5), (8/3, .5)], "m-2t": [(8/9, 2/3), (4/9, 1/3)]},
 }
-MOVE_LEAD = .05                                            # crop share that moving cover 1 out of the big tile costs
+MOVE_LEAD = .05
 
 
 def mosaic(a, covers=None):
     """-> (css class, covers in tile order)."""
     from itertools import permutations
     covers = list(covers if covers is not None else (a.get("covers") or [])[:3])
-    d = os.path.join(ADIR, a["slug"], "covers"); rs = []
+    d = os.path.join(ADIR, a["slug"], "covers")
+    mf = os.path.join(ADIR, a["slug"], "meta.json")
+    meta = json.load(open(mf, encoding="utf-8")) if os.path.isfile(mf) else {}
+    rs = []
     for u in covers:
-        try: w, h = Image.open(os.path.join(d, os.path.basename(u))).size; rs.append(w / h)
-        except OSError: return "", covers
+        fn = os.path.basename(u)
+        fid = os.path.splitext(fn)[0]
+        p = os.path.join(d, fn)
+        if os.path.isfile(p):
+            try: w, h = Image.open(p).size; rs.append(w / h); continue
+            except OSError: pass
+        if fid in meta and len(meta[fid]) >= 2:
+            rs.append(meta[fid][0] / meta[fid][1])
+        else:
+            return "", covers
     opts = MOSAICS.get(len(rs))
     if not opts: return "", covers
     best = None
@@ -186,7 +205,7 @@ body.is-albums .wrap{max-width:1380px}
 .al h2 em{font-style:italic;color:var(--bruple)}
 .al:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){.al .mos,.al .mos img{transition:none}.al:hover .mos img{transform:none}}
-@media (max-width:680px){.grid{grid-template-columns:1fr;gap:28px}.al.wide{grid-column:span 1;container-type:normal}.al.wide .mos{height:auto;aspect-ratio:4/3;grid-template-columns:minmax(0,3fr) minmax(0,2fr) minmax(0,2fr)!important;grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important}.al.wide .mos img{grid-column:auto!important;grid-row:auto!important}.al.wide .mos img:first-child{grid-row:1/3!important}.al.wide .mos img:nth-child(n+6){display:none}}
+@media (max-width:680px){.grid{grid-template-columns:1fr;gap:28px}.al.wide{grid-column:span 1;container-type:normal}.al.wide .mos{height:auto;aspect-ratio:4/3;grid-template-columns:minmax(0,3fr) minmax(0,2fr) minmax(0,2fr)!important;grid-template-rows:minmax(0,1fr) minmax(0,1fr)!important}.al.mos img{grid-column:auto!important;grid-row:auto!important}.al.wide .mos img:first-child{grid-row:1/3!important}.al.wide .mos img:nth-child(n+6){display:none}}
 """
 
 THEME_BTN = ('<button type="button" class="cbtn tbtn" id="tbtn">'
@@ -197,7 +216,9 @@ THEME_SCRIPT = ('<script>(()=>{const K="sadh-photos-theme",de=document.documentE
                 'const apply=v=>{if(v==="light"||v==="dark"){de.dataset.theme=v;if(m)m.content=v;}else{delete de.dataset.theme;if(m)m.content="light dark";}};'
                 'if(b)b.onclick=()=>{const sys=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";const cur=de.dataset.theme||sys,next=cur==="dark"?"light":"dark";'
                 'apply(next===sys?null:next);try{next===sys?localStorage.removeItem(K):localStorage.setItem(K,next);}catch{}};'
-                'addEventListener("storage",e=>{if(e.key===K)apply(e.newValue);});})();</script></body></html>\n')
+                'addEventListener("storage",e=>{if(e.key===K)apply(e.newValue);});'
+                'if(/^(localhost|127\\.0\\.0\\.1)$/.test(location.hostname)){document.querySelectorAll(\'img[src^="https://img.sadh.studio/covers/"]\').forEach(im=>{const r=im.getAttribute("src");im.onerror=()=>{if(im.src!==r)im.src=r;};im.src=r.replace(/^https:\\/\\/img\\.sadh\\.studio\\/covers\\/([^\\/]+)\\//,"/albums/$1/covers/");});}'
+                '})();</script></body></html>\n')
 
 
 def index_page(tmpl, listed):
@@ -236,21 +257,30 @@ def render_page(a, tmpl, base, feed_info=None):
     meta = json.load(open(mf, encoding="utf-8")) if os.path.isfile(mf) else {}
     new_meta = {}
     has_idir = os.path.isdir(os.path.join(d, "img"))
-    bust = f"-{a['bust']}" if a.get("bust") else ""
+    bust = str(a["bust"]) if a.get("bust") else ""
     for p in a.get("posts") or []:
         fr = []
         for fid in p.get("frames") or []:
             fid = str(fid)
             f = os.path.join(d, "img", f"{fid}.jpg")
             if os.path.isfile(f):
-                w, h = Image.open(f).size; v = _hash(f) + bust
-                new_meta[fid] = [w, h, v]
+                w, h = Image.open(f).size
+                # Preserve existing meta entry when [w, h] is unchanged so re-exporting color tweaks
+                # never dirties git status (R2 serves updated bytes via short-TTL revalidating Cache-Control).
+                if fid in meta and len(meta[fid]) >= 2 and meta[fid][:2] == [w, h] and not bust:
+                    new_meta[fid] = meta[fid]
+                    v = ""
+                else:
+                    v = bust
+                    new_meta[fid] = [w, h, v]
             elif fid in meta:
-                w, h, v = meta[fid]
-                new_meta[fid] = [w, h, v]
+                w, h = meta[fid][:2]
+                v = bust
+                new_meta[fid] = meta[fid]
             else:
                 print(f"  ! album {a['slug']}: no img/{fid}.jpg"); continue
-            item = {"id": fid, "w": w, "h": h, "v": v}
+            item = {"id": fid, "w": w, "h": h}
+            if v: item["v"] = v
             fi = feed_info.get(fid)
             if fi:
                 item["hi"] = fi["hi"]
@@ -276,27 +306,37 @@ def render_page(a, tmpl, base, feed_info=None):
     return page
 
 
-def deploy(out, darkroom_tmpl, styles_css, theme_js, feed_info=None):
+def deploy(out, darkroom_tmpl, styles_css, theme_js, feed_info=None, photos_base=""):
     """Write /albums/<slug>/ for every album and the /albums/ index."""
     albums, base = load(), img_base()
+    is_ci = bool(os.environ.get("GITHUB_ACTIONS"))
     tmpl = open(os.path.join(HERE, "templates", "album.html"), encoding="utf-8").read()
     root = os.path.join(out, "albums"); shutil.rmtree(root, ignore_errors=True); os.makedirs(root, exist_ok=True)
     for a in albums:
         src, dst = os.path.join(ADIR, a["slug"]), os.path.join(root, a["slug"])
         if a["hand"]:
-            shutil.copytree(src, dst, dirs_exist_ok=True, ignore=shutil.ignore_patterns("album.yaml", "meta.json", "abc.html", ".DS_Store", *(["img"] if base else [])))
-            if base and not os.environ.get("GITHUB_ACTIONS") and os.path.isdir(os.path.join(src, "img")) and not os.path.exists(os.path.join(dst, "img")):
-                os.symlink(os.path.join(src, "img"), os.path.join(dst, "img"))
+            ign = ["album.yaml", "meta.json", "abc.html", ".DS_Store"]
+            if base: ign.append("img")
+            if base and is_ci: ign.append("covers")
+            shutil.copytree(src, dst, dirs_exist_ok=True, ignore=shutil.ignore_patterns(*ign))
+            if photos_base:
+                idx_f = os.path.join(dst, "index.html")
+                if os.path.isfile(idx_f):
+                    ht = open(idx_f, encoding="utf-8").read()
+                    open(idx_f, "w", encoding="utf-8").write(ht.replace('"/photo/', f'"{photos_base}'))
+            if base and not is_ci and os.path.isdir(os.path.join(src, "img")):
+                img_dst = os.path.join(dst, "img")
+                if not os.path.lexists(img_dst): os.symlink(os.path.join(src, "img"), img_dst)
             continue
         os.makedirs(dst, exist_ok=True)
         open(os.path.join(dst, "index.html"), "w", encoding="utf-8").write(render_page(a, tmpl, base, feed_info))
-        if os.path.isdir(os.path.join(src, "covers")):
+        if os.path.isdir(os.path.join(src, "covers")) and (not base or not is_ci):
             shutil.copytree(os.path.join(src, "covers"), os.path.join(dst, "covers"), dirs_exist_ok=True)
         if os.path.isdir(os.path.join(src, "img")):
             if not base: shutil.copytree(os.path.join(src, "img"), os.path.join(dst, "img"), dirs_exist_ok=True)
-            elif not os.environ.get("GITHUB_ACTIONS"):
+            elif not is_ci:
                 img_dst = os.path.join(dst, "img")
-                if not os.path.exists(img_dst): os.symlink(os.path.join(src, "img"), img_dst)
+                if not os.path.lexists(img_dst): os.symlink(os.path.join(src, "img"), img_dst)
     listed = [a for a in albums if not a.get("hidden")]
     open(os.path.join(root, "index.html"), "w", encoding="utf-8").write(index_page(tmpl, listed))
     return albums

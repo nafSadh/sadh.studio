@@ -162,7 +162,9 @@ dialog.lb::backdrop{background:transparent;overflow:hidden;overscroll-behavior:c
     <div class="links" id="lblinks"></div>
   </div>
 </dialog>
-<script>const IMG={{IMG_JSON}}, RBASE={{IMG_BASE}}, BASE=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"img/":RBASE;
+<script>const IS_LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+const IMG={{IMG_JSON}}, RBASE={{IMG_BASE}}, BASE=IS_LOCAL?"img/":RBASE;
+const locHi = u => (IS_LOCAL && u) ? u.replace(/^https:\/\/img\.sadh\.studio\/photos\//, "/_local/photos/") : u;
 const D = {{DATA_JSON}};
 const root = document.getElementById("sections"), nav = document.getElementById("chnav"), whenTxt = (document.getElementById("when")?.textContent || "").trim();
 const escH = s => String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -205,8 +207,20 @@ D.posts.forEach((p, pIdx) => {
       fig.tabIndex = 0;
       if (f.w > f.h) fig.className = "l";
       fig.dataset.r = (f.w / f.h).toFixed(4);
-      const u = `${BASE}${IMG[f.id]}?v=${f.v||""}`, ru = `${RBASE}${IMG[f.id]}?v=${f.v||""}`;
+      const qv = f.v ? `?v=${f.v}` : "";
+      const u = `${BASE}${IMG[f.id]}${qv}`, ru = `${RBASE}${IMG[f.id]}${qv}`;
       fig.innerHTML = `<img src="${u}" onerror="if(this.src!==this.dataset.r&&this.dataset.r)this.src=this.dataset.r" data-r="${ru}" alt="${escH(f.t || (p.t ? p.t + " — " + f.id : f.id))}" loading="lazy" decoding="async">`;
+      const imEl = fig.querySelector("img");
+      imEl.addEventListener("load", () => {
+        if (!imEl.naturalWidth) return;
+        const ar = imEl.naturalWidth / imEl.naturalHeight;
+        if (Math.abs(ar - (+fig.dataset.r || 1)) > .01) {
+          f.w = imEl.naturalWidth; f.h = imEl.naturalHeight;
+          fig.classList.toggle("l", f.w > f.h);
+          fig.dataset.r = ar.toFixed(4);
+          clearTimeout(jt); jt = setTimeout(justify, 30);
+        }
+      });
       fig.addEventListener("click", () => { openedByKey = false; show(gIdx); });
       fig.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); openedByKey = true; show(gIdx); } else if (e.key === " ") { e.preventDefault(); } });
       fig.addEventListener("keyup", e => { if (e.key === " ") { e.preventDefault(); openedByKey = true; show(gIdx); } });
@@ -289,8 +303,9 @@ const LOADED = new Set();
 let idx = -1, curAr = 1, curHi = "";
 function setHash(u){ try { history.replaceState(null, "", u); } catch {} }
 function warm(u, cb){ if (!u) return; if (LOADED.has(u)) { cb && cb(); return; } const im = new Image(); im.onload = () => { LOADED.add(u); cb && cb(); }; im.src = u; }
-function srcOf(f){ return `${BASE}${IMG[f.id]}?v=${f.v||""}`; }
-function rsrcOf(f){ return `${RBASE}${IMG[f.id]}?v=${f.v||""}`; }
+function srcOf(f){ return `${BASE}${IMG[f.id]}${f.v ? "?v=" + f.v : ""}`; }
+function rsrcOf(f){ return `${RBASE}${IMG[f.id]}${f.v ? "?v=" + f.v : ""}`; }
+function hiOf(f){ return locHi(f.hi || ""); }
 function sideLayout(ar){ return ar < innerWidth / innerHeight; }
 function fitImg(){
   const cs = getComputedStyle(stage);
@@ -320,16 +335,19 @@ function show(i){
       fitImg();
     }
   };
-  lbi.onerror = () => { if (lbi.src !== remSrc && RBASE) lbi.src = remSrc; };
-  curHi = f.hi || "";
+  lbi.onerror = () => {
+    if (f.hi && lbi.src !== f.hi && IS_LOCAL) { lbi.src = f.hi; return; }
+    if (lbi.src !== remSrc && RBASE) lbi.src = remSrc;
+  };
+  curHi = hiOf(f);
   if (curHi && LOADED.has(curHi)) lbi.src = curHi;
   else {
     lbi.src = baseSrc;
-    if (curHi) warm(curHi, () => { if (idx === i && curHi === f.hi) lbi.src = curHi; });
+    if (curHi) warm(curHi, () => { if (idx === i && curHi === hiOf(f)) lbi.src = curHi; });
   }
   setTimeout(() => {
     const n1 = ALL[(i + 1) % ALL.length].f, n2 = ALL[(i - 1 + ALL.length) % ALL.length].f;
-    warm(n1.hi || srcOf(n1)); warm(n2.hi || srcOf(n2));
+    warm(hiOf(n1) || srcOf(n1)); warm(hiOf(n2) || srcOf(n2));
   }, 60);
   const hasCap = f.t && f.t !== it.pTitle;
   lbtitle.textContent = hasCap ? f.t : (ONE ? (document.querySelector("h1")?.textContent.trim() || it.pTitle) : it.pTitle);

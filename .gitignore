@@ -2,4 +2,6 @@
 _site/
 .cache/
 __pycache__/
+photos/*.jpg
 albums/*/img/
+albums/*/covers/

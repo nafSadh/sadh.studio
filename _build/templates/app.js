@@ -61,7 +61,7 @@ function setHash(u){try{history.replaceState(null,'',u);}catch(e){}}
 function show(i,k){if(i<0||i>=photoEls.length)return;idx=i;k=k||0;curK=k;const el=photoEls[i],p0=PHOTOS[+el.dataset.i],timg=el.querySelector('img');
   const vs=GROUPED&&p0.v?p0.v:null,p=vs?PHOTOS[vs[k]]:p0,thumb=vs?p.th:timg.src;curAr=p.ar;
   if(GLOW_SAMPLED[document.documentElement.dataset.variant]){const _g=domGlow(timg);if(_g)document.documentElement.style.setProperty('--lbglow',_g);else document.documentElement.style.removeProperty('--lbglow');}
-  curFull=p.full;lbi.onerror=()=>{lbi.onerror=null;lbi.src=thumb;};
+  curFull=p.full;lbi.onerror=()=>{if(p.rfull&&lbi.src!==p.rfull){lbi.src=p.rfull;return;}lbi.onerror=null;lbi.src=p.rth||thumb;};
   if(LOADED.has(p.full))lbi.src=p.full;else{lbi.src=thumb;warm(p.full,()=>{if(curFull===p.full)lbi.src=p.full;});}
   document.documentElement.classList.add('lb-lock');setTimeout(()=>{warm(fullAt(1));warm(fullAt(-1));},60);
   lbtitle.textContent=p.t||p.pl;
@@ -130,6 +130,13 @@ document.getElementById('themebtn').onclick=()=>{const t=root.getAttribute('data
 // cursor-tracked light pool (any page that includes a .throwlight layer)
 if(document.querySelector('.throwlight')&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
   addEventListener('pointermove',e=>{root.style.setProperty('--throw-x',e.clientX+'px');root.style.setProperty('--throw-y',e.clientY+'px');},{passive:true});}
+
+// local dev support (http://localhost:8768): prefer local _site/_local/ symlinks so unsynced edits preview immediately, falling back to R2
+if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
+  const loc=u=>u?u.replace(/^https:\/\/img\.sadh\.studio\/photos\//,'/_local/photos/').replace(/^https:\/\/img\.sadh\.studio\/thumbs\//,'/_local/thumbs/').replace(/^https:\/\/img\.sadh\.studio\/covers\/([^\/]+)\//,'/albums/$1/covers/'):u;
+  PHOTOS.forEach(p=>{p.rfull=p.full;p.rth=p.th;p.full=loc(p.full);p.th=loc(p.th);});
+  document.querySelectorAll('img[src^="https://img.sadh.studio/"]').forEach(im=>{const r=im.getAttribute('src');im.onerror=()=>{if(im.src!==r)im.src=r;};im.src=loc(r);});
+}
 
 // local file:// support: rewrite root-relative asset and navigation paths when opened from disk
 if(location.protocol==='file:'){

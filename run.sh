@@ -6,7 +6,7 @@
 #   ./run.sh rm <id>...      remove photos
 #   ./run.sh check           warn about mismatches between home.yaml, feed.yaml and photos/
 #   ./run.sh albums [shoot]  port ~/photos/posts/<shoot> into albums/<slug>/, then fold in the feed's frames (albums_feed.py)
-#   ./run.sh sync            upload album images to Cloudflare R2 (see _build/albums_sync.sh)
+#   ./run.sh sync [slug...]  upload photos/, thumbs/, and album images/covers to Cloudflare R2 (see _build/albums_sync.sh)
 set -euo pipefail
 cd "$(dirname "$0")"
 case "${1:-}" in

@@ -13,7 +13,7 @@
 
 Everything here can be done by editing the yaml by hand; ./run.sh check catches slips.
 """
-import os, re, sys
+import json, os, re, sys
 from datetime import datetime
 from pathlib import Path
 from PIL import Image, ImageOps
@@ -65,6 +65,13 @@ def add(files, home_=False, stack=None, location=None, caption=None):
         out = ImageOps.exif_transpose(im).convert("RGB"); out.thumbnail((FULL_EDGE, FULL_EDGE), Image.LANCZOS)
         ex = Image.Exif(); s = when.strftime("%Y:%m:%d %H:%M:%S"); ex[306] = s; ex.get_ifd(0x8769)[36867] = s
         out.save(PDIR / f"{pid}.jpg", "JPEG", quality=FULL_Q, optimize=True, progressive=True, exif=ex.tobytes())
+        tdir = REPO / ".cache" / "r2_thumbs"; tdir.mkdir(parents=True, exist_ok=True)
+        th = out.copy(); th.thumbnail((760, 760), Image.LANCZOS)
+        th.save(tdir / f"{pid}.jpg", "JPEG", quality=66, optimize=True)
+        mf = PDIR / "meta.json"
+        pmeta = json.loads(mf.read_text(encoding="utf-8")) if mf.is_file() else {}
+        pmeta[pid] = [out.size[0], out.size[1], th.size[0], th.size[1], when.strftime("%Y-%m-%d %H:%M:%S")]
+        mf.write_text(json.dumps(pmeta, separators=(",", ":"), sort_keys=True), encoding="utf-8")
         p = {"photo": pid, "origin": origin, "location": loc or "", "date": when.strftime("%Y-%m-%d %H:%M")}
         if caption: p["caption"] = caption
         where = "feed.yaml"
@@ -114,6 +121,12 @@ def rm(ids):
                 out.append({k: one[k] for k in E.PHOTO_KEYS if k in one})
         if not found: print(f"  ! {pid} isn't listed"); continue
         (PDIR / f"{pid}.jpg").unlink(missing_ok=True)       # file first: if that fails, nothing else changes
+        (REPO / ".cache" / "r2_thumbs" / f"{pid}.jpg").unlink(missing_ok=True)
+        mf = PDIR / "meta.json"
+        if mf.is_file():
+            pmeta = json.loads(mf.read_text(encoding="utf-8"))
+            if pmeta.pop(pid, None) is not None:
+                mf.write_text(json.dumps(pmeta, separators=(",", ":"), sort_keys=True), encoding="utf-8")
         E.dump(HOME, hh, home); E.dump(FEED, fh, out)
         print(f"  - {pid}")
 

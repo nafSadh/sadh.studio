@@ -6,8 +6,11 @@ missing or unlisted files, IDs that aren't plain camera IDs, stacks without thei
 missing or odd dates and locations, a date that disagrees with the file, reddit posts
 missing a post id or sub, and exports too small for a sharp lightbox. The build prints
 the same warnings.
+
+When photos/IMG_BASE is set and local photos/*.jpg are absent (e.g. in GitHub Actions CI),
+dimension and capture-date checks validate against photos/meta.json.
 """
-import os, re, sys
+import json, os, re, sys
 from datetime import datetime
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -44,6 +47,8 @@ def run():
     W = []
     try: _, home = E.load(REPO / "home.yaml"); _, feed = E.load(REPO / "feed.yaml")
     except Exception as ex: return [f"can't read the yaml: {ex}"]
+    has_pbase = (PDIR / "IMG_BASE").is_file()
+    pmeta = json.load(open(PDIR / "meta.json", encoding="utf-8")) if (PDIR / "meta.json").is_file() else {}
     # flatten feed.yaml: each photo with the location / date / caption it ends up with
     F, order = {}, []
     for it in feed:
@@ -74,7 +79,7 @@ def run():
         if pid not in F: W.append(f"{pid} is on the wall (home.yaml) but not in feed.yaml"); continue
         f = F[pid]
         for k in FIELDS:
-            if k == "date" and "_stack" in f and pid != f["_stack"]: continue   # stacked photos carry no date
+            if k == "date" and "_stack" in f and pid != f["_stack"]: continue
             a, b = _norm(k, h.get(k)), _norm(k, f.get(k))
             if a != b: W.append(f"{pid}: {k} differs -- home.yaml {h.get(k)!r}, feed.yaml {f.get(k)!r}")
     allp = {**F, **H}
@@ -83,7 +88,9 @@ def run():
         where = "home.yaml" if pid in H and pid not in F else "feed.yaml"
         if not ID.match(pid): W.append(f"{pid}: not a plain camera ID (drop the edit suffix, e.g. -2)")
         f = PDIR / f"{pid}.jpg"
-        if not f.exists(): W.append(f"{pid}: no file photos/{pid}.jpg"); continue
+        has_local = f.exists()
+        if not has_local and not (has_pbase and pid in pmeta):
+            W.append(f"{pid}: no file photos/{pid}.jpg"); continue
         if not p.get("location"): W.append(f"{pid}: no location ({where})")
         if not p.get("origin"): W.append(f"{pid}: no origin ({where})")
         elif str(p["origin"]).startswith("~/photos/") and (Path.home() / "photos").is_dir() and not (Path.home() / str(p["origin"])[2:]).exists():
@@ -94,14 +101,20 @@ def run():
             d = _date(p.get("date"))
             if d is None: W.append(f"{pid}: date {p.get('date')!r} isn't YYYY-MM-DD HH:MM ({where})")
             else:
-                x = _exif_date(f)
+                x = _exif_date(f) if has_local else (datetime.strptime(str(pmeta[pid][4])[:19], "%Y-%m-%d %H:%M:%S") if pid in pmeta and len(pmeta[pid]) >= 5 and pmeta[pid][4] else None)
                 if x and abs((x.replace(second=0) - d).total_seconds()) > 60: W.append(f"{pid}: date {d:%Y-%m-%d %H:%M} but the file says {x:%Y-%m-%d %H:%M}")
-        try:
-            from PIL import Image
-            if max(Image.open(f).size) < 2400: soft.append(f"{pid} {max(Image.open(f).size)}px")
-        except Exception: pass
-    for fn in sorted(os.listdir(PDIR)):
-        if fn.lower().endswith(".jpg") and fn[:-4] not in allp: W.append(f"photos/{fn} isn't listed anywhere")
+        if has_local:
+            try:
+                from PIL import Image
+                if max(Image.open(f).size) < 2400: soft.append(f"{pid} {max(Image.open(f).size)}px")
+            except Exception: pass
+        elif pid in pmeta and max(pmeta[pid][0], pmeta[pid][1]) < 2400:
+            soft.append(f"{pid} {max(pmeta[pid][0], pmeta[pid][1])}px")
+    if PDIR.is_dir():
+        for fn in sorted(os.listdir(PDIR)):
+            if fn.lower().endswith(".jpg") and fn[:-4] not in allp: W.append(f"photos/{fn} isn't listed anywhere")
+    for pid in sorted(pmeta):
+        if pid not in allp: W.append(f"photos/meta.json has unlisted {pid} (run ./run.sh build to prune)")
     # guard 1: user Lightroom edits/ always outrank .agy/ masters
     p_root = Path.home() / "photos"
     if p_root.is_dir():
